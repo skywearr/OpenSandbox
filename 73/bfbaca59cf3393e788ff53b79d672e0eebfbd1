@@ -1,0 +1,49 @@
+server/opensandbox_server/services/k8s/kubernetes_service.py
+  s_ca34731f4d531e::t_30244cd7dee4f8 638-641
+  s_ca34731f4d531e::t_00fb96ca587cca 605-607
+  s_ca34731f4d531e::t_8f3d2dca41c58e 142,156-159,446,455-456,484,575-582,608-610,633-637,642-651,656,710,739,757,759,762,766-783,788,790,796,1364,1406-1408,1449-1454,1460,1463,1468
+server/tests/k8s/test_k8s_client.py
+  s_ca34731f4d531e::t_3adc5c0fb90fbf 624-638
+server/tests/k8s/test_kubernetes_service.py
+  s_ca34731f4d531e::t_30244cd7dee4f8 1993-1995
+  s_ca34731f4d531e::t_ea4c64470989e4 1579,1928-1935,1970,1972,1985,1996,2020-2022,2028-2033,2035-2038,2052-2053,2063,2066-2094,2141
+server/tests/k8s/test_startup_diagnostics.py
+  s_ca34731f4d531e::t_d71ea1c7c9f103 1-39,44-350
+  s_ca34731f4d531e::t_dcf9229dc0b162 40-43
+server/opensandbox_server/services/k8s/k8s_diagnostics.py
+  s_ca34731f4d531e::t_30244cd7dee4f8 26-27,45,322-365,369,374-377,379,383-419,423-450,452,456-470,482-483,485-489,493,495-502,505-506,508-513,515-536
+server/TROUBLESHOOTING.md
+  s_ca34731f4d531e::t_c93c5986c67cb1 3-8
+server/opensandbox_server/services/k8s/agent_sandbox_provider.py
+  s_ca34731f4d531e::t_ae5df43cb32ab4 64,284,316-318
+server/opensandbox_server/services/k8s/batchsandbox_provider.py
+  s_ca34731f4d531e::t_a18a044b4316c7 98,689,719-721
+server/opensandbox_server/services/k8s/provider_common.py
+  s_97f79f17b038c7::t_c3f19c62d71902 21,36-40,70-86
+server/opensandbox_server/services/k8s/client.py
+  s_ca34731f4d531e::t_6257852d86ec4d 89-91,96-101,604-606,609-613,615-619,622
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "73bfbaca59cf3393e788ff53b79d672e0eebfbd1",
+  "prompts": {},
+  "sessions": {
+    "s_97f79f17b038c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a279f9-4e4b-7880-a5d6-87858ed2ad32",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "skywearr <200480810+skywearr@users.noreply.github.com>"
+    },
+    "s_ca34731f4d531e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a07-8a8d-7482-86fc-7a423cccbd04",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "skywearr <200480810+skywearr@users.noreply.github.com>"
+    }
+  }
+}
