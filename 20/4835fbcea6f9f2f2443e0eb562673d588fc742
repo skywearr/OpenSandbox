@@ -1,0 +1,354 @@
+sdks/sandbox/python/src/opensandbox/adapters/converter/event_node.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 20,56-67
+  s_ca34731f4d531e::t_dea82acc06395e 68
+server/opensandbox_server/services/fast_sandbox/service.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 27-29,34-35,74,586-598,624-627,629-636,638-669,671-682,707-709,713-715,727-742,817-834,892-893,896-897
+benchmark/tools/profiles/fast-sandbox-overlaybd-ref.yaml
+  s_ca34731f4d531e::t_f1677a49d8acc1 154-165
+server/opensandbox_server/services/k8s/kubernetes_service.py
+  s_ca34731f4d531e::t_65e1e2fa5b00a3 1449
+  s_ca34731f4d531e::t_f1677a49d8acc1 1347,1431,1814-1815,1853-1862
+components/execd/pkg/web/filesystem_identity_linux.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 22,24,36,38,42-44,67-68,110,121-123,155-159,168-183
+  s_ca34731f4d531e::t_ff28db8acb560d 184-186
+components/execd/pkg/web/controller/filesystem_windows.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 196-205
+components/execd/pkg/web/model/isolated_session.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 191
+server/tests/k8s/test_renew_intent_restart.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 58,82,215,325,344
+server/opensandbox_server/services/k8s/batchsandbox_provider.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 182-183
+cli/src/opensandbox_cli/skills/opensandbox-network-egress.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 3,13,66-68,113-130,193
+sdks/sandbox/python/src/opensandbox/adapters/converter/execution_event_dispatcher.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 102-104,108
+components/ingress/pkg/proxy/metrics_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 375,393-398,415-416
+docs/architecture/data-plane/execd.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 48
+components/execd/pkg/web/filesystem_identity_other.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 28
+cli/tests/test_skills.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 26,132-153,547,561,585
+oseps/README.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 45
+server/tests/test_snapshot_service.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 480-524
+sdks/sandbox/python/src/opensandbox/transport/_async_retry.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 53-73,170,198-208,268-269,287,300,341,369-380
+server/opensandbox_server/services/docker/docker_service.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 112,481,483-485,488-498,506,524,526,535-536,556,564-567,716-728,731,733,746-753,768-779,786-793,1565-1566,1569,1575-1576,1590-1591,1602-1603
+  s_ca34731f4d531e::t_7ec64eb6de9ba4 1604
+benchmark/tools/internal/profile/profile.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 192-193,379-456,694-695,1009-1105,1165-1172
+sdks/sandbox/python/src/opensandbox/adapters/isolated_filesystem_adapter.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 401-408,426
+server/opensandbox_server/services/k8s/agent_sandbox_provider.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 116-117
+cli/src/opensandbox_cli/commands/egress.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 21,24-30,81-85,93,98-114
+server/opensandbox_server/services/k8s/workload_provider.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 21,25,40,79-84,161-239
+components/execd/pkg/web/controller/isolated_session_controller_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 585-612
+components/execd/pkg/web/filesystem_identity.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 18-19,26,50-65,71-72,76-115
+.github/workflows/real-e2e.yml
+  s_ca34731f4d531e::t_f1677a49d8acc1 54,128-130,161,190-192,233,313-315,351,427-429,468,527-529,570,629-631
+benchmark/tools/internal/suite/client.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 114,116,248-376,380-399,464-469
+components/e2b-shim/internal/fakenative/fakenative_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-860
+components/ingress/pkg/sandbox/provider.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 47-49
+cli/tests/test_commands.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 966,971,989,992-1018,1605-1659
+  s_ca34731f4d531e::t_07c5309d091ec2 1660-1661
+oseps/0025-credential-vault-provider-spi.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 6,103,115,362,446-449,465,474,488,504,506,517-518,529,583
+scripts/fast-sandbox-env/integration-env.sh
+  s_ca34731f4d531e::t_f1677a49d8acc1 4775-4790
+scripts/python-execd-hardening-e2e.sh
+  s_ca34731f4d531e::t_f1677a49d8acc1 44,47,52,56
+server/tests/test_snapshot_runtime_factory.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 287-363
+components/execd/pkg/web/model/codeinterpreting.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 55-57
+components/execd/pkg/web/filesystem_identity_watch_linux_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-242
+docs/guides/rootfs-only-snapshots.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 127-132
+benchmark/tools/internal/suite/mixed_workload.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-3370
+components/execd/pkg/runtime/command_start_failure_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-65
+docs/guides/renew-on-access.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 20-21
+scripts/tests/test_docker_e2e_server.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-262
+components/execd/pkg/runtime/command.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 266-274
+server/tests/test_fsb_snapshot_runtime.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 42-43,50,65-68,87-88,94-95,167-175,178-203,1524-1983
+components/ingress/pkg/wake/wake_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 19,30,140-144,1154-1243
+  s_ca34731f4d531e::t_4dca259748aa30 1244-1245
+components/execd/pkg/jupyter/execute/execute_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 1253-1342
+sdks/sandbox/python/scripts/generate_api.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 312-328
+server/opensandbox_server/middleware/date_header.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 17,23,37-61,70-76
+scripts/fast-sandbox-env/tests/test_latency_evidence.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 170,176-187,266-287
+  s_ca34731f4d531e::t_fdd9e812c4d9d1 288
+sdks/sandbox/python/src/opensandbox/transport/_sync_retry.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 30,97,120-130,155-156,174,186,236,260-270
+  s_ca34731f4d531e::t_8d12d34952ab44 271
+server/opensandbox_server/services/fast_sandbox/snapshot_runtime.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 31,35-36,40-41,50-54,89-93,135-137,245-246,405-507,515,517,520-575
+benchmark/tools/internal/report/schema.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 209-212
+benchmark/README.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 39-40,72-76
+  s_ca34731f4d531e::t_446c5aa98ad912 77
+components/execd/pkg/web/proxy_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 64-89
+cli/tests/test_cli_help.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 76-81
+sdks/sandbox/python/tests/test_converters_and_error_handling.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 18,29,37-39,60-66,77-79,1193-1265
+cli/src/opensandbox_cli/skill_registry.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 101,105
+benchmark/tools/internal/collector/leak_audit.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 65-68,90-93,290,551-554,606-617
+components/egress/pkg/droptelemetry/packet.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 20,24-26
+cli/src/opensandbox_cli/skills/opensandbox-sandbox-lifecycle.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 166,170,177-178
+  s_ca34731f4d531e::t_62b1acd69072c5 179
+components/execd/pkg/web/controller/filesystem_watch.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 134-208,219-230,237,248,252-253,255-261,276,279,286-287,289-290
+components/execd/pkg/web/controller/filesystem_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 20,32,153-185,998-1051
+  s_ca34731f4d531e::t_5cba44be567507 1052
+components/execd/pkg/web/model/timeout_bounds_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-52
+components/execd/pkg/web/router_watch_linux_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 78-79,83
+manifests/charts/fast-sandbox/templates/rbac.yaml
+  s_ca34731f4d531e::t_f1677a49d8acc1 142-144,161-166
+components/execd/pkg/web/controller/filesystem.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 219-228
+cli/README.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 240,244,348
+  s_ca34731f4d531e::t_75bf01c73676c8 349
+components/execd/pkg/web/proxy.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 86-91,110
+sdks/sandbox/javascript/src/api/execd.ts
+  s_ca34731f4d531e::t_f1677a49d8acc1 552,821-857,2982,3532-3589,3591-3597
+  s_ca34731f4d531e::t_c18a7b25a7b27f 3590
+sdks/sandbox/python/tests/test_filesystem_identity.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 183-188,191,193,197
+server/opensandbox_server/api/schema.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 1101-1102,1310-1318
+  s_ca34731f4d531e::t_ff2b5e4038e2c3 1319
+server/tests/test_docker_service.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 42-43,2850,3447-3450,3849-3851,3866,3872,3875-3876,3881-3907,3909,3911-3915,3919-3923,3927,3931-3934,4087-4117,4277-4279,5279-5283,5319-5321,5342-5346
+benchmark/tools/internal/collector/soft_reclaim_ops.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 78-117,227-228,663-670,674-856
+  s_ca34731f4d531e::t_fe8326b4d570d3 857
+benchmark/tools/internal/cli/worker.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 319-321,374,404-419,491-498,504-511,625,636,754-800,1163,1165,1185-1214
+  s_ca34731f4d531e::t_ebb9dcad88dcea 1215-1216
+benchmark/tools/internal/report/markdown.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 69,101-106,411-413,852-1112
+benchmark/tools/internal/runner/k8s_runner.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 561-562,571
+components/egress/pkg/fastsandboxnft/quarantine_kernel_linux_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-321
+components/ingress/pkg/proxy/host.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 31,90-91
+scripts/common/cleanup_e2e_server.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-578
+server/opensandbox_server/api/lifecycle.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 50,57-60,102-103,108-120
+server/tests/test_otel_tracing.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 289-295
+server/tests/test_fsb_fastpath_client.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 36,74,76,168-174,350-382,954-1076
+components/execd/pkg/web/model/session.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 32
+components/execd/pkg/jupyter/execute/execute.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 357-359,477-492
+  s_ca34731f4d531e::t_b0bf7c0975ea97 493-494
+specs/sandbox-lifecycle.yml
+  s_ca34731f4d531e::t_f1677a49d8acc1 1027-1029,1031-1036
+scripts/java-e2e.sh
+  s_ca34731f4d531e::t_f1677a49d8acc1 23,27,55
+server/opensandbox_server/services/snapshot_runtime_factory.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 24-27,31,134,136-137,139,142,145-163
+  s_ca34731f4d531e::t_dad24d550e84a0 164
+components/execd/pkg/web/controller/filesystem_watch_linux_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 23,345-349,355,368,370,372-374,376-390,409-433,458-586
+components/ingress/pkg/wake/flight.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 213-214,216,264-265,271
+cli/src/opensandbox_cli/commands/snapshot.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 19-20,42-52,57-61,67,73
+server/opensandbox_server/api/proxy.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 190,198-203,225-226,461-462,484
+sdks/sandbox/python/src/opensandbox/sync/adapters/isolated_filesystem_adapter.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 382-389,407
+components/egress/fastsandbox_policy.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 20-25,41-42,86-92,120,191,203,207,213,219,223,229,239,245,249,255,262,268,277,281-283,290,293,302,306,311-313,317-318,331,334,339,342,351-352,357,360-361,363,369,372,376,401,405,409,428-434,442,459,461,489,491,510-515,522,526,541,544
+server/opensandbox_server/services/snapshot_restore.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 21-23,40-76,207-212,221,224
+server/opensandbox_server/services/snapshot_runtime.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 26,29-33,153,194-225,272,274,300
+scripts/go-e2e.sh
+  s_ca34731f4d531e::t_f1677a49d8acc1 22,26,54
+sdks/sandbox/python/src/opensandbox/api/execd/api/isolated_execution/isolated_replace_content.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 66-67
+benchmark/tools/internal/suite/builtin.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 30,72-73
+server/opensandbox_server/services/fast_sandbox/fastpath_client.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 444-454,683,685,687-688,696-714,717
+  s_ca34731f4d531e::t_efdff59d51fbf7 715-716,718
+benchmark/tools/internal/cli/run.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 31,98-101,263-264,272,404-459
+  s_ca34731f4d531e::t_fe632eae754ff8 460
+server/opensandbox_server/services/k8s/snapshot_runtime.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 35-39,389,391
+components/execd/pkg/web/router.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 73-75,79,282
+components/ingress/pkg/sandbox/fastsandbox_provider.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 352-354,485-512,518,520-521,532,538-541
+components/egress/pkg/droptelemetry/nflog_linux.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 58-63
+components/egress/pkg/fastsandboxnft/fastsandboxnft.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 123-126,168-173,260-265,289,381,394-417,430-434,735-737,793-794,798-806,819,835,880,932,935-939
+sdks/sandbox/python/src/opensandbox/sync/adapters/converter/execution_event_dispatcher.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 84-91
+benchmark/tools/internal/cli/provenance.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 184-188
+components/egress/pkg/fastsandboxnft/quarantine.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-125
+docs/api/index.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 92-93
+scripts/common/docker-e2e-server.sh
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-134
+components/egress/pkg/droptelemetry/kernel_linux_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 132,161-169
+components/egress/fastsandbox_vault.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 335-345,356,360-363
+  s_ca34731f4d531e::t_15e71c5d3e0228 364-365
+components/egress/fastsandbox_subject_mutations_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 255-493,516-524,528-529,540-544
+  s_ca34731f4d531e::t_6986e3c92d87cd 545
+components/e2b-shim/internal/fakenative/server.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-776
+components/ingress/pkg/proxy/proxy.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 275-277,421-422,425-427
+components/ingress/pkg/sandbox/fastsandbox_provider_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 347-351,887-946
+  s_ca34731f4d531e::t_fe238e581d6559 947-948
+sdks/sandbox/javascript/src/adapters/isolatedFilesystemAdapter.ts
+  s_ca34731f4d531e::t_f1677a49d8acc1 137-138,281,292,294,298-321
+server/opensandbox_server/services/composite_service.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 130,132-134
+scripts/csharp-e2e.sh
+  s_ca34731f4d531e::t_f1677a49d8acc1 23,27,55
+server/opensandbox_server/services/helpers.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 24-29,33-37,40,487-488,524-621
+server/tests/test_routes_proxy.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 1935-2147
+specs/execd-api.yaml
+  s_ca34731f4d531e::t_f1677a49d8acc1 939-941,965-968,1111,1130-1131,1652-1654,1682-1685,1715-1793,2369-2371,2384-2387,2706-2726
+components/ingress/pkg/sandbox/fastsandbox_lifecycle_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 59-61,68
+components/ingress/pkg/wake/wake.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 24,43-45,50,111-120,189,207-213,215-217,225-227,346-452
+components/ingress/pkg/proxy/wake_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 29,475-567
+  s_ca34731f4d531e::t_dac5e264822207 568
+docs/cli/index.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 117,181-194
+  s_ca34731f4d531e::t_11e8b642aff374 195
+components/ingress/pkg/proxy/errors.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 79
+.github/workflows/egress-test.yml
+  s_ca34731f4d531e::t_f1677a49d8acc1 120-121
+scripts/python-e2e.sh
+  s_ca34731f4d531e::t_f1677a49d8acc1 23,28,58
+sdks/sandbox/javascript/tests/isolatedFilesystem.replace.test.mjs
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-139
+sdks/sandbox/python/tests/test_wake_retry_transport.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 331-456
+manifests/charts/base/files/fast-sandbox-crds.yaml
+  s_ca34731f4d531e::t_f1677a49d8acc1 1373-1380,1432-1440
+components/egress/pkg/fastsandboxnft/refresh.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 238-243,245,266-270,285-288,332-335,338-351,357,382-383,388,414
+sdks/code-interpreter/python/tests/test_code_service_adapter_streaming.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 31,420-493
+sdks/sandbox/python/src/opensandbox/api/execd/api/filesystem/remove_dirs.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 54-61,94,127,155,186
+components/e2b-shim/internal/fakenative/control.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-304
+docs/guides/credential-vault.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 234
+server/opensandbox_server/services/snapshot_service.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 33,65,81,90,155-157,159,329,334,343,392-395,406-420,431-442,451-459,464,557-590,592,594-597,638,643-646,765-800,841-842,848,852-853,884-885,939-941,943-948,952,957-959,967-974,976-979,985-989,1127-1177,1184-1185,1191,1196
+server/opensandbox_server/services/sandbox_service.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 129-130,132
+server/tests/test_routes_create_delete.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 722-920
+components/egress/pkg/fastsandboxnft/quarantine_test.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-334
+sdks/sandbox/python/tests/test_isolated_filesystem_adapter.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 31-32,112-246
+server/opensandbox_server/integrations/renew_intent/controller.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 121-124,126,149
+server/opensandbox_server/services/docker/snapshot_runtime.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 34-38,187,189
+scripts/javascript-e2e.sh
+  s_ca34731f4d531e::t_f1677a49d8acc1 23,27,55
+benchmark/tools/internal/plot/plot.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 464-466,479-481,2079-2089
+manifests/third-party/fast-sandbox.commit
+  s_ca34731f4d531e::t_f1677a49d8acc1 14
+oseps/0044-openkruise-agents-workload-provider.md
+  s_ca34731f4d531e::t_f1677a49d8acc1 1-263
+benchmark/tools/internal/collector/load_sampler.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 330-351
+server/tests/test_fsb_service.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 163-171,2366-2437
+  s_ca34731f4d531e::t_1ab9867ff708f0 2438-2439
+components/egress/pkg/telemetry/metrics.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 85-87
+components/ingress/pkg/sandbox/fastsandbox_lifecycle.go
+  s_ca34731f4d531e::t_f1677a49d8acc1 42-45,57-58,72-79,210-215,217-218,220-221
+server/tests/k8s/test_kubernetes_service.py
+  s_ca34731f4d531e::t_f1677a49d8acc1 2796-2803,2880-2926,3585-3656
+  s_ca34731f4d531e::t_b7a8d11af69aa2 3657
+server/opensandbox_server/services/fast_sandbox/generated/fastpath_pb2.py
+  s_ca34731f4d531e::t_2585d60d312047 29,49-74,103-116,119-168,171-202
+server/opensandbox_server/services/fast_sandbox/generated/fastpath_pb2_grpc.py
+  s_ca34731f4d531e::t_0a81b61932a295 104-108,211-222,327-331,709-735
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "204835fbcea6f9f2f2443e0eb562673d588fc742",
+  "prompts": {},
+  "sessions": {
+    "s_ca34731f4d531e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a07-8a8d-7482-86fc-7a423cccbd04",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "skywearr <200480810+skywearr@users.noreply.github.com>"
+    }
+  }
+}
