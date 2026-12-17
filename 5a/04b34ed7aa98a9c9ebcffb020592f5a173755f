@@ -1,0 +1,36 @@
+server/opensandbox_server/services/k8s/agent_sandbox_provider.py
+  s_ca34731f4d531e::t_6b6857d4e9f08f 66,799-804
+server/tests/k8s/test_startup_diagnostics.py
+  s_ca34731f4d531e::t_3b20ce23fbdd32 93,232,234-239,252,266
+  s_ca34731f4d531e::t_4ad1287fcdec69 195-231,233,240-242,253-255,259-265,267-269
+  s_ca34731f4d531e::t_7f7ef07e4582fb 243-251,256-258
+  s_ca34731f4d531e::t_07739db8d01820 324
+  s_ca34731f4d531e::t_9b63b374ad1054 194
+server/opensandbox_server/services/k8s/batchsandbox_provider.py
+  s_ca34731f4d531e::t_6b6857d4e9f08f 101,1520,1523,1526,1529
+  s_ca34731f4d531e::t_8db1cff19cd080 1521-1522,1527-1528
+server/opensandbox_server/services/k8s/kubernetes_service.py
+  s_ca34731f4d531e::t_07739db8d01820 143-144,639-643,673-679,681,701-703,710,793-798,800,820-824,831-832,834
+  s_ca34731f4d531e::t_8a06b200016f47 644-646
+  s_ca34731f4d531e::t_8db1cff19cd080 684-686
+server/opensandbox_server/services/k8s/k8s_diagnostics.py
+  s_ca34731f4d531e::t_07739db8d01820 512-518,535-536,558
+server/opensandbox_server/services/k8s/provider_common.py
+  s_ca34731f4d531e::t_6b6857d4e9f08f 70-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5a04b34ed7aa98a9c9ebcffb020592f5a173755f",
+  "prompts": {},
+  "sessions": {
+    "s_ca34731f4d531e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a07-8a8d-7482-86fc-7a423cccbd04",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "skywearr <200480810+skywearr@users.noreply.github.com>"
+    }
+  }
+}
