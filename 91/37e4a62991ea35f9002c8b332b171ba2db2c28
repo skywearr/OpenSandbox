@@ -1,0 +1,1432 @@
+components/execd/pkg/runtime/initmode_other_unix.go
+  s_ca34731f4d531e::t_8458753d479078 18-24,28-31,34-36,43-44,46-58,62-64
+server/opensandbox_server/services/sandbox_service.py
+  s_ca34731f4d531e::t_8458753d479078 33,125-133
+  s_ca34731f4d531e::t_c4ebba23d531e5 134
+components/egress/internal/fastsandbox/policy_persist.go
+  s_ca34731f4d531e::t_8458753d479078 1-460
+components/egress/pkg/credentialvault/active_peer_linux.go
+  s_ca34731f4d531e::t_8458753d479078 25-32,35,39,41,45-50,53,55
+components/egress/internal/fastsandbox/mitm_supervisor.go
+  s_ca34731f4d531e::t_8458753d479078 1-266
+server/opensandbox_server/services/templates/template_service.py
+  s_ca34731f4d531e::t_8458753d479078 651-652
+benchmark/tools/internal/suite/client.go
+  s_ca34731f4d531e::t_8458753d479078 70-81,84-95,100-158,163-173,638-639,842-846
+components/egress/pkg/constants/tables.go
+  s_ca34731f4d531e::t_8458753d479078 1-28
+components/egress/pkg/mitm/revision/subject_lifecycle_unix_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-538
+server/opensandbox_server/services/k8s/kubernetes_service.py
+  s_ca34731f4d531e::t_628947fe627893 167-168
+  s_ca34731f4d531e::t_8458753d479078 54,87-91,164-166,960,973-979,1060,1102,1108,1157-1159,1199-1201,1223,1236,1261-1267,1269,1323-1325,1385-1388,1559-1561,1625,1634-1635,1647,1649-1653,1662-1666,1671-1674,1702-1708,1710,1714-1715,1717-1719,1721-1755,1757-1762,1764-1772
+server/tests/test_concurrency_limit_middleware.py
+  s_ca34731f4d531e::t_8458753d479078 21,72-75,94-95,99,122-127
+components/egress/mitmscripts/tls_decision.py
+  s_ca34731f4d531e::t_8458753d479078 22,66,68,70-71,75-76
+components/egress/pkg/firewall/quarantine/fence_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-555
+components/egress/internal/forward/forward_mode.go
+  s_ca34731f4d531e::t_8458753d479078 1-554
+components/egress/pkg/firewall/nftables/upstream_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-188
+components/egress/pkg/firewall/nftables/exact_tcp_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-180
+components/egress/internal/sidecar/policy_server_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-1357
+docs/architecture/network/egress-drop-telemetry.md
+  s_ca34731f4d531e::t_8458753d479078 14,22
+components/egress/pkg/forwarder/sockopt_linux.go
+  s_ca34731f4d531e::t_8458753d479078 51-53
+components/egress/internal/fastsandbox/policy.go
+  s_ca34731f4d531e::t_8458753d479078 1-547
+components/egress/pkg/observability/telemetry/metrics_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-203
+cli/src/opensandbox_cli/commands/sandbox.py
+  s_ca34731f4d531e::t_8458753d479078 47,362-363,787,903,912,927-928,1035-1037
+benchmark/tools/internal/suite/rollout_disruption.go
+  s_ca34731f4d531e::t_8458753d479078 22,25,35-41,45-68,70-115,125-136,144-146,158,166,204-205,251,253-254,267,274-282,284-288,300-333,338-339,355-510,522-525,527-539,541-557,560,562-584,589,596-607,622-635,648-651,657,671-702,709-714,807-808,811,813-839,842-846,848-854,856,871,882-883,885-897,902-983,985-1069,1073-1078,1116-1148,1153-1166,1173-1183,1203-1216,1218-1222,1224,1226-1233,1235-1240,1242-1245,1247-1249,1251-1274,1276,1278-1281,1283-1325,1327-1359,1361-2995,3019-3053,3056,3066,3081-3151,3239-3240,3242-3272,3295-3300,3307-3337,3344-3350
+components/egress/pkg/observability/droptelemetry/packet.go
+  s_ca34731f4d531e::t_8458753d479078 1-103
+components/egress/tools/egress-trace/main_test.go
+  s_ca34731f4d531e::t_8458753d479078 19-21,48,50-60,79-142,155-192
+sdks/sandbox/python/src/opensandbox/sync/sandbox.py
+  s_ca34731f4d531e::t_8458753d479078 635,701,990-991,1004,1028-1031
+components/egress/pkg/firewall/nftables/teardown_ports.go
+  s_ca34731f4d531e::t_8458753d479078 1-214
+components/egress/internal/fastsandbox/subject_worker.go
+  s_ca34731f4d531e::t_8458753d479078 1-1058
+components/ingress/pkg/proxy/transport.go
+  s_ca34731f4d531e::t_8458753d479078 22-23,35-41,45-53,74-102,112-117
+benchmark/tools/internal/provisioner/infra.go
+  s_ca34731f4d531e::t_8458753d479078 49,176-221
+components/egress/pkg/firewall/iptables/scan_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-74
+components/egress/pkg/firewall/fastsandboxnft/batch_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-546
+components/egress/pkg/mitm/mitmproxy/cacert_seed.go
+  s_ca34731f4d531e::t_8458753d479078 1-227
+components/egress/pkg/mitm/mitmproxy/cacert_update_lifetime_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-202
+manifests/charts/fast-sandbox/Chart.yaml
+  s_ca34731f4d531e::t_8458753d479078 18-19
+cli/src/opensandbox_cli/skills/opensandbox-sandbox-lifecycle.md
+  s_ca34731f4d531e::t_8458753d479078 288
+components/egress/internal/fastsandbox/subject_launch.go
+  s_ca34731f4d531e::t_8458753d479078 1-355
+specs/egress-api.yaml
+  s_ca34731f4d531e::t_8458753d479078 66-119,122-155,230-233,239,313-314,320,352-355,370-371,375-379,403-406,417-424,440-441,463-464,480-481,503-504,526-536,556-563,570-579,614-616,691-695,801-802,846-847,917-923,949-951
+components/egress/pkg/config/registry.go
+  s_ca34731f4d531e::t_8458753d479078 1-111
+components/egress/pkg/config/scan.go
+  s_ca34731f4d531e::t_8458753d479078 1-70
+sdks/sandbox/javascript/tests/sandboxes.lifecycle.test.mjs
+  s_ca34731f4d531e::t_8458753d479078 57-73
+components/egress/internal/sidecar/revision_policy_candidate_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-407
+components/egress/internal/shared/drop_telemetry.go
+  s_ca34731f4d531e::t_8458753d479078 1-79
+server/opensandbox_server/services/k8s/client.py
+  s_ca34731f4d531e::t_8458753d479078 481-488,491-493,498,500,503
+components/egress/internal/fastsandbox/policy_relay_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-608
+components/egress/internal/sidecar/revision_nft_options_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-58
+components/egress/pkg/firewall/nftnetlink/compile_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-635
+components/nodeagent/pkg/sink/oss/oss.go
+  s_ca34731f4d531e::t_8458753d479078 20,22,26,57-58,117,201-213,215-219,262-273,306-320,334,345-348,350,352-357,360-371,373,375-381,384-389,391-392,420-424,502,506,513,516-517,519,524,527-530,534-535,540,543-545,547-553,555-577,624,688-714,726-738,742-745,781-790,866,870-876,891-900,916-918
+components/execd/pkg/isolation/merged_view_test.go
+  s_ca34731f4d531e::t_8458753d479078 259-282
+server/opensandbox_server/services/fast_sandbox/service.py
+  s_ca34731f4d531e::t_8458753d479078 33,83-86,446-447,521-522,534-536,540,542,562-564,568,570,905-910,915-923,928,1176-1200
+benchmark/tools/internal/suite/egress_scale.go
+  s_ca34731f4d531e::t_8458753d479078 81-94,288,795-806
+components/egress/pkg/firewall/nftables/connection_tracker.go
+  s_ca34731f4d531e::t_8458753d479078 1-261
+sdks/sandbox/javascript/src/api/execd.ts
+  s_ca34731f4d531e::t_8458753d479078 522-525,891-894
+components/egress/internal/fastsandbox/tracing_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-97
+components/egress/internal/sidecar/revision_nft_effect_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-238
+docs/api/implementation-compatibility.md
+  s_ca34731f4d531e::t_8458753d479078 29
+components/egress/internal/fastsandbox/server_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-1951
+components/egress/internal/fastsandbox/state_persist.go
+  s_ca34731f4d531e::t_8458753d479078 1-356
+components/egress/internal/sidecar/revision_quarantine_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-194
+components/egress/pkg/observability/droptelemetry/config.go
+  s_ca34731f4d531e::t_8458753d479078 1-92
+components/egress/pkg/dnsproxy/exempt.go
+  s_ca34731f4d531e::t_8458753d479078 22,40
+sdks/sandbox/kotlin/sandbox/src/test/kotlin/com/alibaba/opensandbox/sandbox/pool/SandboxPoolTest.kt
+  s_ca34731f4d531e::t_8458753d479078 805
+sdks/sandbox/python/src/opensandbox/api/lifecycle/models/pvc.py
+  s_ca34731f4d531e::t_8458753d479078 42
+kubernetes/internal/controller/batchsandbox_status.go
+  s_ca34731f4d531e::t_8458753d479078 22,791-794,797-798
+manifests/charts/controller/Chart.yaml
+  s_ca34731f4d531e::t_8458753d479078 5-6
+sdks/sandbox/javascript/src/adapters/sandboxesAdapter.ts
+  s_ca34731f4d531e::t_8458753d479078 341-344,347
+components/egress/internal/shared/blocked_webhook_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-204
+components/ingress/pkg/sandbox/fastsandbox_provider.go
+  s_ca34731f4d531e::t_8458753d479078 280,292
+benchmark/tools/internal/cli/worker_cmd.go
+  s_ca34731f4d531e::t_8458753d479078 49,143,543-547,553,567-569,600,604,607,612-620,668-734
+components/egress/internal/sidecar/shutdown.go
+  s_ca34731f4d531e::t_8458753d479078 1-69
+components/egress/pkg/observability/telemetry/tls_admission_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-397
+components/egress/pkg/mitm/mitmproxy/health_gate_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-75
+components/egress/pkg/policy/policy_test.go
+  s_ca34731f4d531e::t_8458753d479078 336-451
+cli/tests/test_cli_help.py
+  s_ca34731f4d531e::t_8458753d479078 23-29
+components/egress/pkg/mitm/mitmproxy/cacert_source_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-473
+components/egress/pkg/observability/telemetry/drop.go
+  s_ca34731f4d531e::t_8458753d479078 1-111
+sdks/sandbox/csharp/src/OpenSandbox/Internal/ProtectedRedirectHandler.cs
+  s_ca34731f4d531e::t_8458753d479078 26-30,57-63,80,97-118
+  s_ca34731f4d531e::t_6bb3cc656d3a4b 119
+sdks/sandbox/python/src/opensandbox/api/egress/api/credential_vault/post_credential_vault.py
+  s_ca34731f4d531e::t_8458753d479078 72-79
+components/egress/internal/sidecar/revision_mutation_integration_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-864
+sdks/sandbox/kotlin/sandbox/src/main/kotlin/com/alibaba/opensandbox/sandbox/infrastructure/adapters/service/FilesystemAdapter.kt
+  s_ca34731f4d531e::t_8458753d479078 274
+components/egress/pkg/firewall/nftables/manager.go
+  s_ca34731f4d531e::t_8458753d479078 1-987
+components/egress/pkg/firewall/nftnetlink/uapi_linux.go
+  s_ca34731f4d531e::t_8458753d479078 1-184
+components/egress/internal/fastsandbox/vault_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-645
+components/egress/pkg/fastsandbox/subject/registry.go
+  s_ca34731f4d531e::t_8458753d479078 1-340
+components/egress/pkg/mitm/mitmproxy/cacert_capath_integration_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-63
+components/egress/pkg/mitm/mitmproxy/subject_launch_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-99
+components/egress/pkg/policy/coverage.go
+  s_ca34731f4d531e::t_8458753d479078 20,45
+components/egress/tests/smoke-nft.sh
+  s_ca34731f4d531e::t_8458753d479078 27,40-43
+components/egress/pkg/firewall/nftnetlink/exec_other.go
+  s_ca34731f4d531e::t_8458753d479078 1-27
+components/egress/tests/test_mitmscripts_helpers.py
+  s_ca34731f4d531e::t_8458753d479078 1-129
+components/egress/scan_detect_policy_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 33,38-40,42-43,45-46,53-61,220,239-241,243,245-247,249,254,269,271-272,286,288-292,304-305,314,318,321-322,324
+components/egress/tests/test_subject_handshake_close_runtime.py
+  s_ca34731f4d531e::t_8458753d479078 153-157,161
+sdks/sandbox/go/opensandbox_test.go
+  s_ca34731f4d531e::t_8458753d479078 534-552
+components/egress/pkg/mitm/mitmproxy/cacert_seed_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-252
+.github/workflows/release-packages.yml
+  s_ca34731f4d531e::t_8458753d479078 135-199
+components/egress/pkg/config/ports.go
+  s_ca34731f4d531e::t_8458753d479078 1-124
+components/egress/pkg/credentialvault/vaultfile.go
+  s_ca34731f4d531e::t_8458753d479078 29-31,50-54,97-99,111-112,116,119-120
+components/egress/internal/fastsandbox/transition_policy_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-60
+docs/guides/sandbox-extensions.md
+  s_ca34731f4d531e::t_8458753d479078 1-305
+docs/releases/1.3.2-rc.1.md
+  s_ca34731f4d531e::t_8458753d479078 1-189
+components/egress/internal/fastsandbox/server.go
+  s_ca34731f4d531e::t_8458753d479078 1-1276
+components/egress/pkg/policy/domain_set.go
+  s_ca34731f4d531e::t_8458753d479078 49-50,55-58
+components/execd/pkg/web/controller/isolated_session.go
+  s_ca34731f4d531e::t_8458753d479078 449
+components/egress/internal/shared/telemetry_allow_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-267
+components/nodeagent/pkg/sink/oss/oss_test.go
+  s_ca34731f4d531e::t_8458753d479078 122,128,131,134-135,137,145,147,162,167,171,174,177,180,185,188,200,202-206,209-211,214,219,221,473-644,1429-1547
+  s_ca34731f4d531e::t_1aefa9983ce714 1548
+sdks/sandbox/csharp/tests/OpenSandbox.Tests/EndpointReadinessTests.cs
+  s_ca34731f4d531e::t_8458753d479078 95-116
+components/egress/pkg/firewall/nftables/readback_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-274
+server/opensandbox_server/services/fast_sandbox/cr_reader.py
+  s_ca34731f4d531e::t_8458753d479078 56-57,65-66,96-97,101-126
+  s_ca34731f4d531e::t_1039778113d438 127-128
+server/tests/test_validators.py
+  s_ca34731f4d531e::t_8458753d479078 440-443,446-447
+server/opensandbox_server/middleware/concurrency_limit.py
+  s_ca34731f4d531e::t_8458753d479078 37,74
+components/egress/pkg/firewall/iptables/forward_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-82
+sdks/sandbox/go/manager.go
+  s_ca34731f4d531e::t_8458753d479078 66-70
+components/ingress/pkg/proxy/proxy.go
+  s_ca34731f4d531e::t_8458753d479078 28,48-51,218,273-274,276,279-280,282-285,287-316,318-336,338,358,360-361,368-530,609,613,669,686-689
+components/egress/pkg/credentialvault/resolver_auth_test.go
+  s_ca34731f4d531e::t_8458753d479078 19,28,42,484,486,512-536
+  s_ca34731f4d531e::t_e5129af7c1fe56 537-539
+components/egress/scan_main_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-45
+components/egress/pkg/firewall/containment/containment.go
+  s_ca34731f4d531e::t_8458753d479078 1-194
+components/egress/scripts/ci-nft-go-test.sh
+  s_ca34731f4d531e::t_8458753d479078 48
+components/egress/scripts/test_live_vault_image.py
+  s_ca34731f4d531e::t_8458753d479078 113,1097
+docs/guides/telemetry.md
+  s_ca34731f4d531e::t_8458753d479078 63,110,113-115,118-120,128-130,134
+  s_ca34731f4d531e::t_76bfe7a5a4bf2d 135
+components/egress/internal/sidecar/policy_server_drop_established_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-247
+sdks/sandbox/go/lifecycle.go
+  s_ca34731f4d531e::t_8458753d479078 403-415
+components/egress/pkg/mitm/revisionruntime/process_session.go
+  s_ca34731f4d531e::t_8458753d479078 1-366
+sdks/sandbox/python/src/opensandbox/adapters/sse.py
+  s_ca34731f4d531e::t_8458753d479078 18,25-26,74-79
+components/egress/mitmscripts/system.py
+  s_ca34731f4d531e::t_8458753d479078 77,94-96,146-147,377-384,401,404-406,411-424,538-552,555,558-560,768-781,834-836,875-876,884-1085,1444-1458,1837-1846,1853-1857,1861-1862,1866-1867,2073,2076-2092,2095,2097-2104,2107,2453-2454,2511-2512,2514,2525,2528,2531-2533,2547-2548,2771-2774,2779-2799,2854,3029-3040,3042,3068,3072,3369-3371,3373,3378-3383,3385
+components/egress/internal/sidecar/revision_policy_persistence_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-64
+components/egress/pkg/fastsandbox/subject/registry_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-306
+components/egress/pkg/credentialvault/active_peer_other.go
+  s_ca34731f4d531e::t_8458753d479078 21-28
+components/e2b-shim/pkg/adapter/adapter.go
+  s_ca34731f4d531e::t_8458753d479078 1-688
+sdks/sandbox/python/src/opensandbox/api/egress/api/credential_vault/get_credential_vault_bindings.py
+  s_ca34731f4d531e::t_8458753d479078 53-56
+components/egress/pkg/dnsproxy/sandbox_host_local_test.go
+  s_ca34731f4d531e::t_8458753d479078 27,67-70,166-169,200-203,259-262
+components/egress/internal/sidecar/revision_mutation.go
+  s_ca34731f4d531e::t_8458753d479078 1-228
+components/egress/pkg/constants/headers.go
+  s_ca34731f4d531e::t_8458753d479078 1-42
+docs/.vitepress/config.mts
+  s_ca34731f4d531e::t_8458753d479078 233,241
+benchmark/tools/internal/cli/run.go
+  s_ca34731f4d531e::t_8458753d479078 439-446
+components/egress/pkg/policy/domain_set_test.go
+  s_ca34731f4d531e::t_8458753d479078 73-88
+components/egress/pkg/firewall/quarantine/namespace_other.go
+  s_ca34731f4d531e::t_8458753d479078 1-28
+benchmark/tools/internal/provisioner/helm.go
+  s_ca34731f4d531e::t_8458753d479078 326-329
+components/egress/pkg/observability/droptelemetry/runtime.go
+  s_ca34731f4d531e::t_8458753d479078 1-301
+components/egress/pkg/firewall/nftables/whole_dns_encoding.go
+  s_ca34731f4d531e::t_8458753d479078 1-161
+components/egress/internal/sidecar/revision_quarantine.go
+  s_ca34731f4d531e::t_8458753d479078 1-85
+components/egress/pkg/mitm/mitmproxy/launch_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-530
+server/tests/test_schema.py
+  s_ca34731f4d531e::t_8458753d479078 22-23,275-283,1121-1157
+sdks/sandbox/python/src/opensandbox/api/egress/api/credential_vault/get_credential_vault.py
+  s_ca34731f4d531e::t_8458753d479078 53-56
+sdks/sandbox/python/src/opensandbox/api/egress/api/credential_vault/get_credential_vault_credentials.py
+  s_ca34731f4d531e::t_8458753d479078 53-56
+components/egress/pkg/mitm/revision/transport_unix.go
+  s_ca34731f4d531e::t_8458753d479078 1-305
+components/egress/pkg/policy/always_rules.go
+  s_ca34731f4d531e::t_8458753d479078 25,31-32,35,266,270
+sdks/sandbox/python/src/opensandbox/api/egress/api/policy/delete_policy.py
+  s_ca34731f4d531e::t_8458753d479078 71-74
+cli/src/opensandbox_cli/output.py
+  s_ca34731f4d531e::t_8458753d479078 302
+sdks/sandbox/python/src/opensandbox/api/egress/api/policy/get_policy.py
+  s_ca34731f4d531e::t_8458753d479078 49-52
+components/egress/pkg/mitm/revision/subject_transport_unix_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-292
+components/egress/pkg/firewall/fastsandboxnft/refresh.go
+  s_ca34731f4d531e::t_8458753d479078 1-740
+components/egress/pkg/mitm/mitmproxy/cacert_export.go
+  s_ca34731f4d531e::t_8458753d479078 1-565
+.agents/skills/opensandbox-pr-review/package.json
+  s_ca34731f4d531e::t_8458753d479078 3-4
+components/egress/scan_kernel_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 33-34,36-39,85-88,90,92-93,95,100,123,125,128-129,131-132
+components/egress/pkg/dnsproxy/infra_test.go
+  s_ca34731f4d531e::t_8458753d479078 31
+server/tests/k8s/test_batchsandbox_provider.py
+  s_ca34731f4d531e::t_8458753d479078 17,42,313-335,907-977,1586-1594,3099-3116,3177-3218,3454-3471,3473-3475,3497,3615-3616,3627,3656
+components/ingress/pkg/proxy/http.go
+  s_ca34731f4d531e::t_8458753d479078 30-33,70-72
+components/egress/internal/fastsandbox/subject_baseline_bench_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-431
+components/egress/pkg/fastsandbox/subject/subject.go
+  s_ca34731f4d531e::t_8458753d479078 1-104
+components/egress/pkg/config/mode_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-96
+components/egress/mitmscripts/subject_revision_ipc.py
+  s_ca34731f4d531e::t_8458753d479078 15,17-18
+components/egress/pkg/firewall/nftables/revalidation_capacity_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-66
+components/egress/pkg/firewall/nftables/connections_other.go
+  s_ca34731f4d531e::t_8458753d479078 1-41
+components/egress/pkg/observability/droptelemetry/kernel_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-283
+components/egress/pkg/observability/scandetection/detector.go
+  s_ca34731f4d531e::t_8458753d479078 1-278
+components/egress/pkg/observability/events/scan_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-61
+components/egress/pkg/policy/hostselector/selector.go
+  s_ca34731f4d531e::t_8458753d479078 1-146
+components/execd/pkg/runtime/replay_buffer.go
+  s_ca34731f4d531e::t_8458753d479078 21,23,35,45-56
+  s_ca34731f4d531e::t_0e49f29e136d08 57
+components/egress/pkg/firewall/nftables/testdata/drop-off.nft
+  s_ca34731f4d531e::t_8458753d479078 1-77
+components/egress/pkg/firewall/containment/containment_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-121
+server/opensandbox_server/services/k8s/pvc_inventory.py
+  s_ca34731f4d531e::t_8458753d479078 1-74
+components/egress/tests/test_credential_bound_h2_upstream_retirement.py
+  s_ca34731f4d531e::t_8458753d479078 105
+specs/sandbox-lifecycle.yml
+  s_ca34731f4d531e::t_8458753d479078 2497,2499-2501,3107,3152,3357-3358
+.agents/skills/opensandbox-pr-review/SKILL.md
+  s_ca34731f4d531e::t_8458753d479078 3-4,7,9,23-24,42-43,198,279,281,283-314,316,320,325,379,383-384,397
+components/egress/pkg/firewall/nftables/established_drop.go
+  s_ca34731f4d531e::t_8458753d479078 1-1211
+server/tests/k8s/test_kubernetes_service.py
+  s_ca34731f4d531e::t_8458753d479078 18,45,50,2485,2520,2533-2665,3003,3019,3085,3088,3458-3534,3540,3560-3570,3581,3589
+components/egress/pkg/firewall/fastsandboxnft/fastsandboxnft_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-171
+components/egress/internal/forward/forward_mode_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-453
+components/egress/internal/fastsandbox/transition_observability_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-117
+server/opensandbox_server/services/constants.py
+  s_ca34731f4d531e::t_8458753d479078 41-43,233-234
+components/egress/pkg/firewall/nftables/quiescence_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-503
+sdks/sandbox/csharp/tests/OpenSandbox.Tests/FilesystemAdapterTests.cs
+  s_ca34731f4d531e::t_8458753d479078 353-368,408-420
+  s_ca34731f4d531e::t_c2698c76fb2c02 421
+sdks/sandbox/python/src/opensandbox/manager.py
+  s_ca34731f4d531e::t_8458753d479078 275-277,283,289-292
+components/egress/tests/test_mitmscripts_system.py
+  s_ca34731f4d531e::t_8458753d479078 118-130,176,307,310,320-323,2850-2956,3295,3302,3308,3331,3352,3391,3423,3431-3912
+components/egress/pkg/constants/marks.go
+  s_ca34731f4d531e::t_8458753d479078 1-49
+components/egress/pkg/credentialvault/resolver_auth.go
+  s_ca34731f4d531e::t_8458753d479078 30,39,154-158,199-203
+components/execd/pkg/runtime/bash_session_cleanup_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-521
+components/egress/pkg/mitm/mitmproxy/wait_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-38
+sdks/sandbox/python/src/opensandbox/api/egress/api/credential_vault/get_credential_vault_bindings_binding_name.py
+  s_ca34731f4d531e::t_8458753d479078 58-61
+components/egress/pkg/credentialvault/resolver_client_test.go
+  s_ca34731f4d531e::t_8458753d479078 32,562-714
+  s_ca34731f4d531e::t_900d321092e49c 715
+components/egress/pkg/firewall/nftables/established_drop_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-852
+sdks/sandbox/csharp/src/OpenSandbox/Services/ISandboxes.cs
+  s_ca34731f4d531e::t_8458753d479078 220-245
+server/opensandbox_server/services/k8s/agent_sandbox_provider.py
+  s_ca34731f4d531e::t_8458753d479078 522,536
+components/egress/internal/fastsandbox/subject_teardown_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-258
+sdks/sandbox/csharp/tests/OpenSandbox.Tests/ProtectedRedirectHandlerTests.cs
+  s_ca34731f4d531e::t_8458753d479078 95-123
+tests/python/tests/test_fsb_e2e.py
+  s_ca34731f4d531e::t_8458753d479078 722-762
+ROADMAP.md
+  s_ca34731f4d531e::t_8458753d479078 3,21-22,24,33-36,46-47,54,56-57,65,67
+components/egress/pkg/firewall/nftables/exact_tcp.go
+  s_ca34731f4d531e::t_8458753d479078 1-313
+components/egress/pkg/mitm/mitmproxy/cacert_bundle_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-162
+components/egress/internal/fastsandbox/subject_recovery_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-386
+components/egress/pkg/mitm/mitmproxy/cacert_capath_availability_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-396
+components/egress/pkg/observability/telemetry/metrics.go
+  s_ca34731f4d531e::t_8458753d479078 1-465
+cli/tests/test_utils.py
+  s_ca34731f4d531e::t_8458753d479078 87-88,90
+components/egress/internal/sidecar/resolve_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-57
+docs/cli/index.md
+  s_ca34731f4d531e::t_8458753d479078 102-103
+components/egress/pkg/firewall/fastsandboxnft/upstream_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-180
+components/egress/internal/sidecar/credential_vault_handler_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-807
+components/egress/mitmscripts/subject_admission.py
+  s_ca34731f4d531e::t_8458753d479078 20,34,88,94-97,494,497-501,507,520,522-523,534-539
+manifests/charts/node-agent/Chart.yaml
+  s_ca34731f4d531e::t_8458753d479078 19-20
+sdks/mcp/sandbox/python/README.md
+  s_ca34731f4d531e::t_8458753d479078 7-8
+sdks/sandbox/python/src/opensandbox/sync/adapters/sandboxes_adapter.py
+  s_ca34731f4d531e::t_8458753d479078 199,214,409-411,418-419
+server/tests/test_fsb_mapping.py
+  s_ca34731f4d531e::t_8458753d479078 194-244
+components/execd/pkg/web/controller/isolated_session_files.go
+  s_ca34731f4d531e::t_8458753d479078 23,29,602-617,620,626-637
+  s_ca34731f4d531e::t_0ae828c8b3deff 638-639
+components/egress/internal/fastsandbox/subject_target.go
+  s_ca34731f4d531e::t_8458753d479078 1-41
+components/egress/pkg/firewall/fastsandboxnft/drop_telemetry_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-362
+sdks/sandbox/python/tests/test_resume_request.py
+  s_ca34731f4d531e::t_8458753d479078 19,24,29-59
+  s_ca34731f4d531e::t_ef44bc64e70dd1 60
+components/execd/pkg/runtime/errors.go
+  s_ca34731f4d531e::t_8458753d479078 73-75
+components/egress/pkg/config/config.go
+  s_ca34731f4d531e::t_8458753d479078 1-232
+sdks/sandbox/python/src/opensandbox/api/lifecycle/models/credential.py
+  s_ca34731f4d531e::t_8458753d479078 35
+components/egress/internal/sidecar/revision_recovery.go
+  s_ca34731f4d531e::t_8458753d479078 1-237
+components/egress/internal/sidecar/mitm.go
+  s_ca34731f4d531e::t_8458753d479078 1-417
+components/egress/internal/sidecar/revision_policy_mutation.go
+  s_ca34731f4d531e::t_8458753d479078 1-201
+components/egress/pkg/firewall/nftables/whole_dns_history.go
+  s_ca34731f4d531e::t_8458753d479078 1-454
+components/egress/tests/test_revision_ipc.py
+  s_ca34731f4d531e::t_8458753d479078 145,339-345
+components/egress/pkg/firewall/nftables/connections_linux.go
+  s_ca34731f4d531e::t_8458753d479078 1-247
+components/egress/pkg/mitm/revision/subject_ready_unix.go
+  s_ca34731f4d531e::t_8458753d479078 1-52
+docs/architecture/data-plane/execd.md
+  s_ca34731f4d531e::t_8458753d479078 48-49
+components/egress/internal/fastsandbox/resolve_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-533
+components/egress/pkg/firewall/iptables/redirect.go
+  s_ca34731f4d531e::t_8458753d479078 1-378
+components/egress/pkg/firewall/nftnetlink/uapi.go
+  s_ca34731f4d531e::t_8458753d479078 1-131
+components/egress/pkg/mitm/revisionruntime/process_session_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-374
+components/egress/pkg/mitm/mitmproxy/health_gate.go
+  s_ca34731f4d531e::t_8458753d479078 1-129
+components/egress/internal/sidecar/revision_recovery_healthz_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-223
+components/egress/pkg/observability/droptelemetry/packet_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-98
+components/egress/internal/fastsandbox/subject_ready_wait_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-226
+components/egress/pkg/credentialvault/resolver_client.go
+  s_ca34731f4d531e::t_8458753d479078 36,52-56,200,210-211,214,216-218,235,250-254,260,263,279,282-284,306,317,332-346,388-390,410
+components/egress/pkg/fastsandbox/actionhandler/actionhandler.go
+  s_ca34731f4d531e::t_8458753d479078 1-327
+components/egress/pkg/firewall/iptables/gateway_mitm_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-120
+sdks/sandbox/csharp/src/OpenSandbox/SandboxManager.cs
+  s_ca34731f4d531e::t_8458753d479078 201-209
+components/egress/internal/fastsandbox/subject_queue.go
+  s_ca34731f4d531e::t_8458753d479078 1-46
+components/egress/pkg/firewall/nftnetlink/runner.go
+  s_ca34731f4d531e::t_8458753d479078 1-68
+server/tests/k8s/test_informer.py
+  s_ca34731f4d531e::t_8458753d479078 475-537
+components/egress/pkg/mitm/revision/coordinator.go
+  s_ca34731f4d531e::t_8458753d479078 1-272
+components/egress/pkg/constants/configuration.go
+  s_ca34731f4d531e::t_8458753d479078 17,19,27,32-33,37,39-42,45,49-50,52-59,63,68-69,77-80,82-86
+components/egress/pkg/firewall/nftables/conntrack_linux.go
+  s_ca34731f4d531e::t_8458753d479078 1-51
+components/egress/internal/sidecar/revision_nft_quiescence_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-318
+kubernetes/internal/controller/capacity_metrics_test.go
+  s_ca34731f4d531e::t_8458753d479078 48-52,103-108,127
+manifests/charts/ingress-gateway/README.md
+  s_ca34731f4d531e::t_8458753d479078 3
+sdks/sandbox/python/src/opensandbox/api/lifecycle/models/credential_binding.py
+  s_ca34731f4d531e::t_8458753d479078 36
+components/execd/pkg/web/controller/isolated_session_controller_test.go
+  s_ca34731f4d531e::t_8458753d479078 24,390,392,407-408,1101-1201
+  s_ca34731f4d531e::t_12ff52afea5c1c 1202
+components/egress/pkg/fastsandbox/actionhandler/actionhandler_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-178
+server/opensandbox_server/services/k8s/workload_provider.py
+  s_ca34731f4d531e::t_8458753d479078 143-148
+components/egress/internal/fastsandbox/transition_vault_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-348
+components/egress/internal/shared/telemetry_allow.go
+  s_ca34731f4d531e::t_8458753d479078 1-81
+components/egress/pkg/config/mode.go
+  s_ca34731f4d531e::t_8458753d479078 1-102
+components/egress/pkg/credentialvault/resolve_admission_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-81
+components/egress/pkg/observability/telemetry/cgroup_linux.go
+  s_ca34731f4d531e::t_8458753d479078 1-69
+docs/guides/credential-vault.md
+  s_ca34731f4d531e::t_8458753d479078 226
+sdks/sandbox/csharp/src/OpenSandbox/Options.cs
+  s_ca34731f4d531e::t_8458753d479078 241-245,294-298
+sdks/sandbox/csharp/tests/OpenSandbox.NetStandardCompat.Tests/OpenSandbox.NetStandardCompat.Tests.csproj
+  s_ca34731f4d531e::t_8458753d479078 40
+components/egress/pkg/firewall/nftables/conntrack_other.go
+  s_ca34731f4d531e::t_8458753d479078 1-27
+sdks/sandbox/kotlin/sandbox/src/main/kotlin/com/alibaba/opensandbox/sandbox/HttpClientProvider.kt
+  s_ca34731f4d531e::t_8458753d479078 113-133
+components/egress/pkg/observability/telemetry/quarantine.go
+  s_ca34731f4d531e::t_8458753d479078 1-77
+components/egress/main.go
+  s_ca34731f4d531e::t_8458753d479078 26-31,34-35,47-49,52,55-61,65,69-70,73-75,79,82-83,85-86,90-95,98,102,108,112,115
+sdks/sandbox/python/src/opensandbox/api/egress/models/custom_header_entry.py
+  s_ca34731f4d531e::t_8458753d479078 31-32
+components/egress/pkg/mitm/revision/coordinator_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-333
+benchmark/tools/internal/provisioner/workload.go
+  s_ca34731f4d531e::t_8458753d479078 974-975
+components/egress/pkg/observability/events/scan.go
+  s_ca34731f4d531e::t_8458753d479078 1-64
+components/egress/pkg/firewall/iptables/gateway_dns_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-243
+components/egress/pkg/mitm/mitmproxy/stop.go
+  s_ca34731f4d531e::t_8458753d479078 1-96
+components/egress/pkg/observability/telemetry/tls_shadow_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-71
+components/execd/pkg/web/controller/filesystem_list_vanished_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-130
+components/egress/mitmscripts/credential_bound.py
+  s_ca34731f4d531e::t_8458753d479078 41,44,62,169-170,224,231-242,255-257,260-261,290,311,396,447,449-450,469,633,760,763-767,772,790,793,799,802-808,810-813,830,835-851,853-860,862-864,866,936-939,943
+  s_ca34731f4d531e::t_762752512b1ac8 944
+components/egress/pkg/firewall/iptables/backend.go
+  s_ca34731f4d531e::t_8458753d479078 1-68
+components/egress/pkg/firewall/nftables/whole_dns_history_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-663
+components/egress/pkg/mitm/revisionruntime/update.go
+  s_ca34731f4d531e::t_8458753d479078 1-247
+components/egress/internal/sidecar/revision_policy_persistence.go
+  s_ca34731f4d531e::t_8458753d479078 1-100
+components/egress/internal/fastsandbox/vault_snapshot_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-765
+oseps/0022-multi-sandbox-egress-control-plane.md
+  s_ca34731f4d531e::t_8458753d479078 7,207,214-215
+sdks/sandbox/javascript/tests/sandbox.connect.resume.test.mjs
+  s_ca34731f4d531e::t_8458753d479078 35-36,140-143
+sdks/sandbox/python/src/opensandbox/api/egress/api/credential_vault/delete_credential_vault.py
+  s_ca34731f4d531e::t_8458753d479078 49-64
+sdks/sandbox/python/src/opensandbox/api/egress/models/credential.py
+  s_ca34731f4d531e::t_8458753d479078 35
+components/egress/pkg/policy/atomic_store_other.go
+  s_ca34731f4d531e::t_8458753d479078 29-32,54-56
+components/egress/pkg/mitm/mitmproxy/cacert_mount_integration_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-52
+components/execd/pkg/runtime/bash_session.go
+  s_ca34731f4d531e::t_8458753d479078 30-31,210,212,216,218-221,223-224,227-230,233-246,318-319,321,332,335-364,367-409,430-431,478,492,591-596,598,600,605,611,614-618,840-844,849-850,854-856,858
+components/egress/internal/sidecar/revision_launch.go
+  s_ca34731f4d531e::t_8458753d479078 1-223
+sdks/sandbox/python/src/opensandbox/api/execd/api/filesystem/list_directory.py
+  s_ca34731f4d531e::t_8458753d479078 129-132,181-184,228-231,278-280
+  s_ca34731f4d531e::t_23f794961367c0 281
+components/egress/internal/sidecar/run.go
+  s_ca34731f4d531e::t_8458753d479078 1-194
+components/egress/tests/smoke-dns.sh
+  s_ca34731f4d531e::t_8458753d479078 26,39-42
+components/egress/internal/shared/upstream_proxy.go
+  s_ca34731f4d531e::t_8458753d479078 1-47
+benchmark/tools/internal/provisioner/steps.go
+  s_ca34731f4d531e::t_8458753d479078 100
+components/egress/pkg/credentialvault/testdata/gen/main.go
+  s_ca34731f4d531e::t_8458753d479078 107-117
+components/egress/internal/sidecar/test_helpers_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-147
+components/egress/pkg/firewall/nftables/connections_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-226
+components/egress/cleanup_script_test.go
+  s_ca34731f4d531e::t_8458753d479078 49
+components/execd/pkg/isolation/bind_view.go
+  s_ca34731f4d531e::t_8458753d479078 88
+components/execd/pkg/isolation/dotdot_prefix_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-61
+sdks/sandbox/javascript/src/api/egress.ts
+  s_ca34731f4d531e::t_8458753d479078 52,56-135,198,201,265-266,269,302,340-341,363-366,371-377,405-406,439,480,519,560,604-606,655-660,701,736,801-808,824-827,880-883,892-903,926-937,947-953,956,959-960
+  s_ca34731f4d531e::t_2234f2ea1c7426 954-955,957-958
+components/egress/pkg/credentialvault/active_socket.go
+  s_ca34731f4d531e::t_8458753d479078 25-26,37,54,59,128-133,135-142,173-180
+manifests/charts/base/README.md
+  s_ca34731f4d531e::t_8458753d479078 3
+docs/examples/kubernetes-pvc-volume-mount.md
+  s_ca34731f4d531e::t_8458753d479078 117
+components/egress/internal/fastsandbox/subject_readiness_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-928
+components/egress/pkg/credentialvault/resolve_admission.go
+  s_ca34731f4d531e::t_8458753d479078 11
+sdks/sandbox/python/tests/test_sandbox_service_adapter_lifecycle.py
+  s_ca34731f4d531e::t_8458753d479078 389-392,687-690
+server/opensandbox_server/services/validators.py
+  s_ca34731f4d531e::t_8458753d479078 31,57,426
+components/egress/pkg/credentialvault/vault.go
+  s_ca34731f4d531e::t_8458753d479078 18,38,41-42,44-46,51,95,272,320,517,520,523,631-633,651-653,660-662,763-768,778-780,782-787,940-942,944-945,952-954,956-957,963-965,967,974-976,978,1275-1301,1308-1324,1333-1341,1343,1353-1361,1363,1368-1376,1403-1415,1417-1420,1422-1423,1429-1430,1432-1448,1574-1579,1723-1730,1735-1737
+components/egress/pkg/observability/droptelemetry/sidecar_kernel_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-156
+components/ingress/pkg/sandbox/endpoint.go
+  s_ca34731f4d531e::t_8458753d479078 44-47
+components/egress/pkg/observability/telemetry/credential_transitions.go
+  s_ca34731f4d531e::t_8458753d479078 1-98
+components/egress/tests/mitm-sse-truncation/run.sh
+  s_ca34731f4d531e::t_8458753d479078 99,167-212,218-219
+components/egress/pkg/credentialvault/resolve_handler.go
+  s_ca34731f4d531e::t_8458753d479078 37,40,284,290-292,400-405,413,419-421,523-525,528-537,539,543,547,551,553,830,834,1145,1147,1150,1154,1157-1158,1161,1163
+components/egress/pkg/firewall/fastsandboxnft/refresh_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-804
+benchmark/tools/internal/suite/rollout_disruption_helpers.go
+  s_ca34731f4d531e::t_8458753d479078 1-306
+components/egress/scripts/test_dockerfile_build_overrides.py
+  s_ca34731f4d531e::t_8458753d479078 77,79,84-90,142-145
+components/egress/pkg/firewall/iptables/gateway_dns_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-227
+components/egress/pkg/firewall/fastsandboxnft/testdata/drop-reasons.tsv
+  s_ca34731f4d531e::t_8458753d479078 1-23
+components/egress/mitmscripts/tls_registry.py
+  s_ca34731f4d531e::t_8458753d479078 15,17-18,591-619
+components/egress/pkg/firewall/containment/kernel_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-329
+sdks/mcp/sandbox/python/server.json
+  s_ca34731f4d531e::t_8458753d479078 1-38
+benchmark/README.md
+  s_ca34731f4d531e::t_8458753d479078 36,68-71,141-142,197
+manifests/charts/controller/README.md
+  s_ca34731f4d531e::t_8458753d479078 103,106
+components/egress/pkg/observability/events/webhook.go
+  s_ca34731f4d531e::t_8458753d479078 1-204
+components/egress/pkg/firewall/nftables/lease_kernel_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-226
+sdks/sandbox/go/filesystem_identity_test.go
+  s_ca34731f4d531e::t_8458753d479078 22,169-200
+  s_ca34731f4d531e::t_955b0b44d42787 201
+components/egress/pkg/constants/paths.go
+  s_ca34731f4d531e::t_8458753d479078 1-43
+components/egress/internal/sidecar/static_passthrough_startup_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-51
+benchmark/tools/internal/provisioner/helpers.go
+  s_ca34731f4d531e::t_8458753d479078 70
+sdks/sandbox/python/src/opensandbox/api/egress/api/credential_vault/patch_credential_vault.py
+  s_ca34731f4d531e::t_8458753d479078 76-83,108-112,142-146,171-175,203-206
+  s_ca34731f4d531e::t_0f574e2c70808a 207
+components/egress/internal/shared/shared_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-277
+components/egress/pkg/observability/droptelemetry/runtime_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-651
+components/egress/pkg/observability/telemetry/drop_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-131
+components/egress/pkg/credentialvault/vault_test.go
+  s_ca34731f4d531e::t_8458753d479078 29,861,915,927,1281-1316,1352-1485
+components/egress/pkg/observability/scandetection/detector_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-461
+components/egress/pkg/firewall/fastsandboxnft/quarantine_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-334
+components/execd/pkg/runtime/ctrl.go
+  s_ca34731f4d531e::t_8458753d479078 132
+sdks/sandbox/go/sandbox.go
+  s_ca34731f4d531e::t_8458753d479078 490-503
+components/egress/pkg/config/env.go
+  s_ca34731f4d531e::t_8458753d479078 1-143
+components/egress/pkg/firewall/nftables/quiescence.go
+  s_ca34731f4d531e::t_8458753d479078 1-33
+kubernetes/internal/controller/capacity_metrics.go
+  s_ca34731f4d531e::t_8458753d479078 37,56,88-95,152-158,181,240-242
+  s_ca34731f4d531e::t_844b5b0897b926 243
+components/egress/mitmscripts/credential_bound_h2.py
+  s_ca34731f4d531e::t_8458753d479078 420-422,428,919-931
+components/egress/pkg/mitm/mitmproxy/cacert_trust_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-118
+sdks/sandbox/javascript/src/sandbox.ts
+  s_ca34731f4d531e::t_8458753d479078 1104-1105,1115-1119,1137,1157-1159
+components/egress/pkg/dnsproxy/proxy.go
+  s_ca34731f4d531e::t_8458753d479078 32,34,36-37,44-46,69,76,138,175,254-263,276,284-285,305,308,313,322,329,367,371,461-470,493-496,538,798-809,814,817-819,822,827,830,836,847-849,852-854,877,1119
+manifests/charts/server/values.yaml
+  s_ca34731f4d531e::t_8458753d479078 163,174
+server/opensandbox_server/services/composite_service.py
+  s_ca34731f4d531e::t_8458753d479078 129-131
+components/egress/internal/sidecar/revision_write_handler_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-186
+components/egress/pkg/firewall/fastsandboxnft/quarantine.go
+  s_ca34731f4d531e::t_8458753d479078 1-125
+kubernetes/internal/controller/pool_scaling_stability_test.go
+  s_ca34731f4d531e::t_8458753d479078 27,564-666
+  s_ca34731f4d531e::t_080d6b4ff78a5f 667
+components/egress/pkg/policy/persist.go
+  s_ca34731f4d531e::t_8458753d479078 23,41,53
+benchmark/tools/internal/suite/soft_memory_reclaim.go
+  s_ca34731f4d531e::t_8458753d479078 512-513,515,525-535
+  s_ca34731f4d531e::t_5322f906e4a177 536
+cli/tests/test_commands.py
+  s_ca34731f4d531e::t_8458753d479078 773-826,1177-1207,1263,1273,1307-1328
+  s_ca34731f4d531e::t_f7a6ef75cb902d 1329
+components/egress/internal/fastsandbox/subject_dispatch_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-333
+components/egress/pkg/firewall/nftables/dynamic.go
+  s_ca34731f4d531e::t_8458753d479078 1-466
+sdks/sandbox/python/src/opensandbox/api/egress/models/credential_auth.py
+  s_ca34731f4d531e::t_8458753d479078 60-65
+components/egress/internal/fastsandbox/vault_persist_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-112
+sdks/sandbox/python/tests/test_sandbox_sync_business_logic.py
+  s_ca34731f4d531e::t_8458753d479078 679,689,755
+server/tests/test_fsb_volumes_mapping.py
+  s_ca34731f4d531e::t_8458753d479078 1-619
+server/tests/test_docker_service.py
+  s_ca34731f4d531e::t_8458753d479078 49,216-393,774-777,779-790,792-809,811-817,819-822,825,827-830,2601-2602,2626-2631,2636-2641,2646-2687,2690-3078,3644,3647,3650-3653,3655-3656,3659-3673,5103-5104,5109,5114
+components/egress/pkg/credentialvault/static_passthrough_test.go
+  s_ca34731f4d531e::t_8458753d479078 23-24,32,77,92,103
+components/egress/pkg/firewall/quarantine/fence_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-265
+components/egress/pkg/constants/env.go
+  s_ca34731f4d531e::t_8458753d479078 1-104
+components/egress/pkg/dnsproxy/proxy_test.go
+  s_ca34731f4d531e::t_8458753d479078 31-32,353,355,687-709
+  s_ca34731f4d531e::t_e05acfdf44e1c6 710
+server/opensandbox_server/services/helpers.py
+  s_ca34731f4d531e::t_8458753d479078 48,60,368-378,628
+sdks/sandbox/python/src/opensandbox/api/egress/models/credential_binding.py
+  s_ca34731f4d531e::t_8458753d479078 36
+server/tests/test_idle_pause_lifecycle_recording.py
+  s_ca34731f4d531e::t_8458753d479078 71-77
+cli/README.md
+  s_ca34731f4d531e::t_8458753d479078 16-17,260,264
+  s_ca34731f4d531e::t_56b92d3138796f 265
+components/execd/pkg/runtime/bash_session_group_other_unix.go
+  s_ca34731f4d531e::t_8458753d479078 1-38
+server/tests/test_fsb_service.py
+  s_ca34731f4d531e::t_8458753d479078 1773-1802,2313-2315
+  s_ca34731f4d531e::t_fc5b45c3527f73 2316
+components/egress/tests/smoke-dns-upstream-blackhole.sh
+  s_ca34731f4d531e::t_8458753d479078 45,48-49,94-97
+components/egress/pkg/mitm/revisionruntime/update_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-375
+oseps/0038-openkruise-agents-workload-provider.md
+  s_ca34731f4d531e::t_8458753d479078 1-263
+components/egress/pkg/dnsproxy/resolved_ip_bench_test.go
+  s_ca34731f4d531e::t_8458753d479078 23
+components/egress/pkg/firewall/nftables/teardown_ports_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-174
+components/egress/pkg/firewall/nftables/drop_telemetry_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-308
+components/egress/pkg/firewall/iptables/gateway_dns.go
+  s_ca34731f4d531e::t_8458753d479078 1-233
+kubernetes/internal/controller/batchsandbox_status_test.go
+  s_ca34731f4d531e::t_8458753d479078 153-231
+components/egress/tests/test_credential_bound_h2_lifecycle.py
+  s_ca34731f4d531e::t_8458753d479078 518,965
+components/execd/pkg/runtime/sql_test.go
+  s_ca34731f4d531e::t_8458753d479078 216-263
+components/egress/go.mod
+  s_ca34731f4d531e::t_8458753d479078 3,49,58
+components/egress/internal/shared/nameserver.go
+  s_ca34731f4d531e::t_8458753d479078 1-101
+components/egress/pkg/firewall/nftables/readback.go
+  s_ca34731f4d531e::t_8458753d479078 1-256
+components/egress/pkg/policy/hostselector/testdata/fuzz/FuzzParse/8d4a659fd9f5640a
+  s_ca34731f4d531e::t_8458753d479078 1-2
+components/egress/internal/sidecar/policy_server.go
+  s_ca34731f4d531e::t_8458753d479078 1-1331
+docs/releases/1.3.2-rc.1.yaml
+  s_ca34731f4d531e::t_8458753d479078 1-101
+components/egress/internal/fastsandbox/tracing.go
+  s_ca34731f4d531e::t_8458753d479078 1-161
+sdks/sandbox/kotlin/sandbox/src/test/kotlin/com/alibaba/opensandbox/sandbox/infrastructure/adapters/service/FilesystemAdapterTest.kt
+  s_ca34731f4d531e::t_8458753d479078 26,41-42,146-177
+  s_ca34731f4d531e::t_e933a3f22f7f8a 178
+components/egress/pkg/dnsproxy/decision_log_test.go
+  s_ca34731f4d531e::t_8458753d479078 31
+components/egress/pkg/firewall/iptables/transparent.go
+  s_ca34731f4d531e::t_8458753d479078 1-188
+components/egress/pkg/observability/telemetry/tls_admission.go
+  s_ca34731f4d531e::t_8458753d479078 1-147
+.github/workflows/egress-test.yml
+  s_ca34731f4d531e::t_8458753d479078 67-73,93,100,109,123-125,129,131-133,141,154,161,208-225,324-411,416-417,425-427,464-469,482,493-499,508-509,511-513,533,541,550,552
+components/egress/pkg/firewall/nftables/apply_effect_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-86
+components/egress/pkg/observability/telemetry/credential_transitions_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-226
+components/execd/pkg/runtime/types.go
+  s_ca34731f4d531e::t_8458753d479078 110-115
+docs/sdks/index.md
+  s_ca34731f4d531e::t_8458753d479078 33
+components/egress/internal/fastsandbox/policy_concurrency_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-450
+components/egress/pkg/mitm/mitmproxy/subject_admission_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-170
+components/egress/pkg/mitm/mitmproxy/launch.go
+  s_ca34731f4d531e::t_8458753d479078 1-618
+components/egress/pkg/mitm/mitmproxy/upstream.go
+  s_ca34731f4d531e::t_8458753d479078 1-142
+components/egress/pkg/observability/events/broadcaster.go
+  s_ca34731f4d531e::t_8458753d479078 1-147
+components/egress/pkg/firewall/nftables/connection_tracker_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-83
+components/egress/pkg/observability/telemetry/hostmetrics_linux.go
+  s_ca34731f4d531e::t_8458753d479078 1-38
+components/egress/internal/fastsandbox/transition_rules_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-166
+.agents/skills/opensandbox-pr-review/templates/report.html
+  s_ca34731f4d531e::t_8458753d479078 40,510,684-685,688
+components/e2b-shim/README.md
+  s_ca34731f4d531e::t_8458753d479078 7,11-19,145,150
+components/egress/internal/sidecar/revision_policy_candidate_integration_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-62
+components/execd/pkg/web/controller/codeinterpreting_test.go
+  s_ca34731f4d531e::t_8458753d479078 222-237
+sdks/sandbox/csharp/src/OpenSandbox/Adapters/FilesystemAdapter.cs
+  s_ca34731f4d531e::t_8458753d479078 171-174
+components/egress/pkg/observability/telemetry/tls_shadow.go
+  s_ca34731f4d531e::t_8458753d479078 1-45
+components/egress/internal/sidecar/revision_policy_persistence_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-196
+sdks/sandbox/python/src/opensandbox/sync/manager.py
+  s_ca34731f4d531e::t_8458753d479078 255-257,263,269-272
+components/egress/docs/fast-sandbox-docs.md
+  s_ca34731f4d531e::t_8458753d479078 3,6-7
+server/opensandbox_server/services/docker/snapshot_runtime.py
+  s_ca34731f4d531e::t_8458753d479078 33-37,161,254,313-324
+  s_ca34731f4d531e::t_5074d097fd8d4d 325
+server/opensandbox_server/services/k8s/informer.py
+  s_ca34731f4d531e::t_8458753d479078 34,297-304,306-310,406-408,414,430,441
+components/egress/internal/fastsandbox/vault_snapshot.go
+  s_ca34731f4d531e::t_8458753d479078 1-414
+components/egress/pkg/firewall/nftables/interval_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-58
+sdks/sandbox/kotlin/sandbox/src/test/kotlin/com/alibaba/opensandbox/sandbox/infrastructure/adapters/service/SandboxesAdapterTest.kt
+  s_ca34731f4d531e::t_8458753d479078 88-98
+  s_ca34731f4d531e::t_59f6801ecef010 87
+components/egress/pkg/firewall/iptables/transparent_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-112
+components/egress/internal/fastsandbox/subject_revision_integration_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-408
+server/tests/test_fsb_cr_reader.py
+  s_ca34731f4d531e::t_8458753d479078 274-354
+components/egress/pkg/firewall/nftnetlink/exec_linux.go
+  s_ca34731f4d531e::t_8458753d479078 1-68
+components/egress/pkg/mitm/mitmproxy/cacert_export_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-74
+components/egress/internal/fastsandbox/mitm.go
+  s_ca34731f4d531e::t_8458753d479078 1-172
+components/egress/internal/fastsandbox/subject_metrics_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-767
+components/egress/pkg/firewall/nftnetlink/compile.go
+  s_ca34731f4d531e::t_8458753d479078 1-1192
+components/egress/tests/smoke-dns-upstream-probe.sh
+  s_ca34731f4d531e::t_8458753d479078 32,35-36,49-52,81,106-107,109-110
+components/egress/pkg/firewall/fastsandboxnft/quarantine_kernel_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-321
+benchmark/tools/internal/collector/rollout_ops.go
+  s_ca34731f4d531e::t_8458753d479078 40,42-43,46,51,54-57,70-87,92-113,116-118,120-121,135-1412,1414-1467,1469,1520,1533,1665,1670,1674,1676-1789,1843-1884,1886-1891,1902-1903,1906-1908,1910,1912,1921-1933,1939,1948,1952,1958-1963,1970,1974,1977,1981-1994,1999-2003,2006-2010,2014,2145,2207,2220-2235,2268-2410,2424-2434,2436-2442,2449-2450,2454-2458,2468,2488-2490,2515-2585,2587-2589
+  s_ca34731f4d531e::t_caf448d502f0e7 2586,2590
+components/egress/internal/fastsandbox/vault_exchange_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-635
+components/egress/pkg/config/ports_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-112
+components/ingress/pkg/proxy/fastsandbox_dial_retry_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-820
+sdks/sandbox/python/src/opensandbox/api/egress/api/credential_vault/get_credential_vault_credentials_credential_name.py
+  s_ca34731f4d531e::t_8458753d479078 58-61
+oseps/0023-credential-bound-tls-interception.md
+  s_ca34731f4d531e::t_8458753d479078 5,7,216-217,424,436,478,480,482,522,528,546,548,554,566
+benchmark/tools/internal/profile/profile.go
+  s_ca34731f4d531e::t_8458753d479078 339-364,635-643,660-665,667,672-696,700-706,997-1004,1011-1034,1040,1042
+oseps/0039-opt-in-pause-optimization.md
+  s_ca34731f4d531e::t_8458753d479078 1-253
+components/egress/internal/sidecar/revision_mutation_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-652
+components/egress/scripts/cleanup.sh
+  s_ca34731f4d531e::t_8458753d479078 58-59,61-66,68,89-108,112
+components/egress/internal/shared/host_resolver.go
+  s_ca34731f4d531e::t_8458753d479078 1-96
+sdks/sandbox/python/tests/test_sse.py
+  s_ca34731f4d531e::t_8458753d479078 93-112,116
+components/egress/pkg/mitm/mitmproxy/tls_shadow_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-89
+cli/src/opensandbox_cli/utils.py
+  s_ca34731f4d531e::t_8458753d479078 23,118,136-153
+  s_ca34731f4d531e::t_6c16ff4a48679b 154-155
+components/egress/pkg/policy/hostselector/selector_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-136
+components/ingress/pkg/sandbox/fastsandbox_provider_test.go
+  s_ca34731f4d531e::t_8458753d479078 225-246
+components/egress/Dockerfile
+  s_ca34731f4d531e::t_8458753d479078 127-128,131-132
+components/egress/internal/fastsandbox/subject_worker_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-1683
+benchmark/tools/internal/cli/worker.go
+  s_ca34731f4d531e::t_8458753d479078 891-947,950-961,963-992,995-1031,1128-1147,1149,1155-1161,1163,1165-1166,1175-1180,1187-1189,1192-1244,1247-1253,1256,1260-1266,1268-1271
+components/egress/pkg/mitm/mitmproxy/tls_admission_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-202
+docs/guides/index.md
+  s_ca34731f4d531e::t_8458753d479078 22,29
+sdks/sandbox/python/src/opensandbox/sandbox.py
+  s_ca34731f4d531e::t_8458753d479078 655,719,1033-1034,1047,1067-1070
+components/egress/pkg/policy/policy.go
+  s_ca34731f4d531e::t_8458753d479078 23-25,28-29,107,112,192-194,196,200-206,208,211-213,222-398,440-443,558,574-576,578-591
+components/nodeagent/pkg/sink/oss/oss_rollback_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-301
+sdks/sandbox/python/src/opensandbox/services/sandbox.py
+  s_ca34731f4d531e::t_8458753d479078 112,237-239,245
+components/egress/pkg/mitm/revision/transport_unix_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-292
+sdks/sandbox/python/src/opensandbox/api/egress/models/policy_status_response.py
+  s_ca34731f4d531e::t_8458753d479078 42-44
+components/egress/pkg/config/env_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-88
+components/execd/pkg/web/controller/filesystem.go
+  s_ca34731f4d531e::t_8458753d479078 29,304,317-322,330-335,346-348
+components/egress/scripts/test_cleanup_sh.py
+  s_ca34731f4d531e::t_8458753d479078 1-180
+components/egress/pkg/firewall/nftables/quiescence_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-257
+README.md
+  s_ca34731f4d531e::t_8458753d479078 64,70,73,240
+server/opensandbox_server/api/schema.py
+  s_ca34731f4d531e::t_8458753d479078 30,316-334,336-340,345-349,518-522,526-530,923-924,926,1247-1250
+components/egress/tests/smoke-dynamic-ip.sh
+  s_ca34731f4d531e::t_8458753d479078 27,38-41
+server/tests/k8s/test_pvc_inventory.py
+  s_ca34731f4d531e::t_8458753d479078 1-74
+components/egress/internal/fastsandbox/run.go
+  s_ca34731f4d531e::t_8458753d479078 1-540
+components/egress/tests/test_subject_admission.py
+  s_ca34731f4d531e::t_8458753d479078 336,497-558,569-570
+server/opensandbox_server/services/k8s/workload_access.py
+  s_ca34731f4d531e::t_8458753d479078 17,78,80
+components/egress/tests/test_subject_admission_safety.py
+  s_ca34731f4d531e::t_8458753d479078 126-127,146-147,177-178,194-195
+components/egress/internal/shared/credential_vault_active.go
+  s_ca34731f4d531e::t_8458753d479078 1-81
+manifests/charts/server/Chart.yaml
+  s_ca34731f4d531e::t_8458753d479078 19-20
+components/nodeagent/cmd/oss-cleanup/main_test.go
+  s_ca34731f4d531e::t_8458753d479078 153-186
+components/egress/pkg/firewall/fastsandboxnft/testdata/drop-off.nft
+  s_ca34731f4d531e::t_8458753d479078 1-119
+components/egress/pkg/firewall/fastsandboxnft/fastsandboxnft.go
+  s_ca34731f4d531e::t_8458753d479078 1-1672
+components/egress/pkg/firewall/nftables/upstream.go
+  s_ca34731f4d531e::t_8458753d479078 1-154
+components/egress/pkg/firewall/iptables/forward.go
+  s_ca34731f4d531e::t_8458753d479078 1-89
+components/egress/pkg/observability/telemetry/cgroup_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-133
+components/execd/pkg/runtime/bash_session_test.go
+  s_ca34731f4d531e::t_8458753d479078 24,26,28,30-32,884-1028,1055,1129-1295,1687-1742
+components/egress/internal/fastsandbox/blocked_webhook_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-205
+components/egress/internal/shared/blocked_webhook.go
+  s_ca34731f4d531e::t_8458753d479078 1-184
+components/egress/internal/shared/upstream_proxy_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-150
+components/egress/internal/sidecar/revision_quarantine_shutdown_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-134
+components/egress/internal/shared/mitm_supervisor.go
+  s_ca34731f4d531e::t_8458753d479078 1-186
+components/egress/pkg/observability/telemetry/quarantine_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-80
+components/egress/tests/test_credential_bound_runtime.py
+  s_ca34731f4d531e::t_8458753d479078 544-547,941
+components/egress/mitmscripts/decision_snapshot.py
+  s_ca34731f4d531e::t_8458753d479078 222,240-244,266,292,294,306,309-311,313,315-316,318-323
+components/nodeagent/cmd/oss-cleanup/main.go
+  s_ca34731f4d531e::t_8458753d479078 36,60-61,270-287
+components/nodeagent/pkg/state/state.go
+  s_ca34731f4d531e::t_8458753d479078 183,195-201
+  s_ca34731f4d531e::t_48fd34a7d30735 202-203
+sdks/sandbox/python/src/opensandbox/api/egress/models/credential_vault_mutation_request.py
+  s_ca34731f4d531e::t_8458753d479078 38-41
+docs/sdks/go.md
+  s_ca34731f4d531e::t_8458753d479078 206-211
+components/egress/pkg/firewall/nftables/manager_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-1025
+components/egress/mitmscripts/revision_ipc.py
+  s_ca34731f4d531e::t_8458753d479078 32,36,102-170,175-187,297,310-319,381-383,438
+sdks/sandbox/javascript/src/services/sandboxes.ts
+  s_ca34731f4d531e::t_8458753d479078 68
+server/opensandbox_server/constants.py
+  s_ca34731f4d531e::t_8458753d479078 17-19
+components/egress/pkg/firewall/fastsandboxnft/fastsandboxnft_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-1647
+components/egress/internal/fastsandbox/policy_persist_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-918
+components/egress/pkg/firewall/nftables/containment_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-53
+docs/guides/filesystem-watch.md
+  s_ca34731f4d531e::t_8458753d479078 1-134
+components/egress/pkg/firewall/nftables/lease_capacity_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-36
+components/egress/internal/sidecar/revision_policy_candidate.go
+  s_ca34731f4d531e::t_8458753d479078 1-213
+components/egress/pkg/policy/log_skip.go
+  s_ca34731f4d531e::t_8458753d479078 22-23,29,36-42
+components/egress/internal/sidecar/revision_nft_effect_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-236
+components/egress/scripts/test_ci_privileged_go_test.py
+  s_ca34731f4d531e::t_8458753d479078 45,47-48,112-116,256,329,337-340,356,358,363,366,375-376,381-384,386,404-405,425,429,434,455-456,467
+sdks/sandbox/kotlin/sandbox/src/main/kotlin/com/alibaba/opensandbox/sandbox/domain/services/Sandboxes.kt
+  s_ca34731f4d531e::t_8458753d479078 414-421
+components/egress/internal/shared/drop_telemetry_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-194
+sdks/sandbox/python/tests/test_sandbox_business_logic.py
+  s_ca34731f4d531e::t_8458753d479078 999,1009,1076
+components/egress/pkg/firewall/iptables/redirect_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-343
+sdks/sandbox/javascript/src/api/lifecycle.ts
+  s_ca34731f4d531e::t_8458753d479078 1778,1780-1782,2253,2288,2443
+components/egress/internal/sidecar/revision_recovery_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-447
+components/egress/internal/fastsandbox/interception_default_mode_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-110
+components/nodeagent/pkg/sink/oss/oss_dst_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-792
+components/egress/internal/scan/scan_detection.go
+  s_ca34731f4d531e::t_8458753d479078 1-549
+components/egress/pkg/firewall/iptables/gateway_mitm.go
+  s_ca34731f4d531e::t_8458753d479078 1-264
+components/egress/pkg/mitm/revision/subject_transport_unix.go
+  s_ca34731f4d531e::t_8458753d479078 1-329
+components/egress/pkg/policy/atomic_store_raw_nondurable_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 80-180
+components/egress/pkg/policy/rules_loader.go
+  s_ca34731f4d531e::t_8458753d479078 55-56
+components/egress/tests/mitm-sse-truncation/client.py
+  s_ca34731f4d531e::t_8458753d479078 111-115,117-121
+cli/tests/test_output.py
+  s_ca34731f4d531e::t_8458753d479078 99-103
+components/egress/pkg/firewall/fastsandboxnft/drop_telemetry.go
+  s_ca34731f4d531e::t_8458753d479078 1-78
+manifests/charts/ingress-gateway/Chart.yaml
+  s_ca34731f4d531e::t_8458753d479078 18-19
+components/execd/pkg/web/controller/codeinterpreting.go
+  s_ca34731f4d531e::t_8458753d479078 157-164
+manifests/charts/opensandbox/Chart.yaml
+  s_ca34731f4d531e::t_8458753d479078 19-20,46,50,53,56,60,64
+sdks/sandbox/go/filesystem_watch.go
+  s_ca34731f4d531e::t_8458753d479078 81-87
+components/execd/pkg/isolation/merged_view.go
+  s_ca34731f4d531e::t_8458753d479078 114,132-142,156,238,330,352,382,409,698,713
+server/configuration.md
+  s_ca34731f4d531e::t_8458753d479078 73,79-84,152,195
+components/egress/internal/sidecar/revision_policy_mutation_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-933
+server/opensandbox_server/services/fast_sandbox/create_mapping.py
+  s_ca34731f4d531e::t_8458753d479078 29,31-32,34,37,50-64,75-82,86-87,113-115,222-233,249-251,305-315,450-750
+  s_ca34731f4d531e::t_fd25428ad88354 751
+components/egress/internal/fastsandbox/interception_logging_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-61
+components/egress/mitmscripts/upstream_proxy.py
+  s_ca34731f4d531e::t_8458753d479078 62-70,113,121-122,125,141-162,169-183,230-235,248
+components/execd/pkg/runtime/replay_buffer_test.go
+  s_ca34731f4d531e::t_8458753d479078 37-93,236-269
+oseps/0037-shared-filesystem-virtio-blk-volumes-for-fast-sandbox.md
+  s_ca34731f4d531e::t_8458753d479078 1-803
+docs/guides/pause-resume.md
+  s_ca34731f4d531e::t_8458753d479078 27-30
+components/execd/pkg/web/controller/command.go
+  s_ca34731f4d531e::t_8458753d479078 206
+manifests/charts/opensandbox/README.md
+  s_ca34731f4d531e::t_8458753d479078 91,93
+components/egress/pkg/firewall/nftables/pre_inbound_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-156
+components/egress/pkg/observability/telemetry/cgroup_other.go
+  s_ca34731f4d531e::t_8458753d479078 1-23
+components/egress/pkg/policy/merge_test.go
+  s_ca34731f4d531e::t_8458753d479078 48-70
+components/egress/pkg/credentialvault/decision_snapshot.go
+  s_ca34731f4d531e::t_8458753d479078 24
+sdks/sandbox/go/filesystem_identity.go
+  s_ca34731f4d531e::t_8458753d479078 26-27
+server/opensandbox_server/services/docker/docker_service.py
+  s_ca34731f4d531e::t_8458753d479078 204-205,353-354,383-387,698-705,718-732,783-792,876-880,1226-1227,1372-1404,1418,1442-1453,1462-1467
+server/tests/test_fsb_snapshot_runtime.py
+  s_ca34731f4d531e::t_8458753d479078 102,127,129,135,792-807
+  s_ca34731f4d531e::t_e0c92b09aaadf1 808-810
+manifests/charts/fast-sandbox/README.md
+  s_ca34731f4d531e::t_8458753d479078 88
+components/egress/internal/fastsandbox/vault_persist.go
+  s_ca34731f4d531e::t_8458753d479078 1-433
+components/e2b-shim/main_test.go
+  s_ca34731f4d531e::t_8458753d479078 210-226
+components/egress/internal/fastsandbox/tls_admission_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-99
+components/egress/internal/sidecar/revision_policy_mount_integration_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-122
+components/egress/pkg/credentialvault/active_socket_test.go
+  s_ca34731f4d531e::t_8458753d479078 191-202
+  s_ca34731f4d531e::t_f24a783bd87a1e 203
+sdks/sandbox/python/src/opensandbox/adapters/converter/sandbox_model_converter.py
+  s_ca34731f4d531e::t_8458753d479078 35,51,86-95,388,417-422,438
+kubernetes/internal/controller/sandboxsnapshot_lifecycle.go
+  s_ca34731f4d531e::t_8458753d479078 72-74,76,81-85,227-228,230-244,262
+sdks/sandbox/kotlin/sandbox/src/main/kotlin/com/alibaba/opensandbox/sandbox/infrastructure/adapters/service/SandboxesAdapter.kt
+  s_ca34731f4d531e::t_8458753d479078 34,590-605,609
+components/egress/tests/smoke-webhook.sh
+  s_ca34731f4d531e::t_8458753d479078 1-156
+sdks/sandbox/csharp/src/OpenSandbox/Adapters/SandboxesAdapter.cs
+  s_ca34731f4d531e::t_8458753d479078 28,184-193
+  s_ca34731f4d531e::t_ae941d18683485 194-195
+components/egress/pkg/mitm/mitmproxy/cacert_source.go
+  s_ca34731f4d531e::t_8458753d479078 1-223
+components/egress/pkg/dnsproxy/upstream.go
+  s_ca34731f4d531e::t_8458753d479078 27,32,35,54
+components/egress/tests/test_upstream_proxy.py
+  s_ca34731f4d531e::t_8458753d479078 288-311
+manifests/charts/base/files/fast-sandbox-crds.yaml
+  s_ca34731f4d531e::t_8458753d479078 1023-1118
+server/opensandbox_server/services/fast_sandbox/snapshot_runtime.py
+  s_ca34731f4d531e::t_8458753d479078 155-158,161,170-176
+components/egress/internal/shared/policy_utils.go
+  s_ca34731f4d531e::t_8458753d479078 1-184
+components/egress/internal/fastsandbox/upstream_proxy_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-168
+components/egress/pkg/firewall/nftables/lease_continuity_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-166
+components/execd/pkg/runtime/sql.go
+  s_ca34731f4d531e::t_8458753d479078 58,61,139,171-186,188
+server/opensandbox_server/services/docker/container_ops.py
+  s_ca34731f4d531e::t_8458753d479078 40,53,79-83,335-345,347-352,354
+components/egress/tests/bench_subject_revision.py
+  s_ca34731f4d531e::t_8458753d479078 136,138
+components/egress/internal/sidecar/revision_quarantine_effect_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-188
+components/egress/pkg/observability/telemetry/cgroup_parse.go
+  s_ca34731f4d531e::t_8458753d479078 1-60
+components/egress/pkg/firewall/nftnetlink/exec.go
+  s_ca34731f4d531e::t_8458753d479078 1-104
+sdks/sandbox/python/src/opensandbox/api/egress/api/policy/patch_policy.py
+  s_ca34731f4d531e::t_8458753d479078 75-82
+server/opensandbox_server/services/k8s/create_helpers.py
+  s_ca34731f4d531e::t_8458753d479078 44,128
+components/egress/pkg/policy/merge.go
+  s_ca34731f4d531e::t_8458753d479078 19,25-45,47,100-102,104-105,111-112,115-117,130-131,133,152-159,161,172,174-176,185,187
+components/egress/internal/shared/nameserver_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-97
+components/egress/pkg/observability/telemetry/hostmetrics_stub.go
+  s_ca34731f4d531e::t_8458753d479078 1-21
+components/egress/pkg/dnsproxy/upstream_test.go
+  s_ca34731f4d531e::t_8458753d479078 27
+components/egress/internal/sidecar/revision_policy_mutation_integration_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-275
+components/egress/internal/fastsandbox/policy_snapshot_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-569
+components/egress/revision_runtime_startup_test.go
+  s_ca34731f4d531e::t_8458753d479078 27-28,35,63,70,82,89,97-100,169,204,216-219,269-270,273,286,299-300,313-315,355-356,360-418
+  s_ca34731f4d531e::t_3a6d2d0407f6b6 419
+components/egress/pkg/observability/telemetry/cgroup_parse_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-85
+sdks/sandbox/python/src/opensandbox/api/egress/api/policy/put_policy.py
+  s_ca34731f4d531e::t_8458753d479078 1-233
+sdks/sandbox/python/src/opensandbox/api/egress/api/policy/post_policy.py
+  s_ca34731f4d531e::t_8458753d479078 1-245
+components/egress/pkg/observability/events/events_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-178
+components/egress/internal/fastsandbox/subject_launch_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-351
+components/egress/mitmscripts/subject_revision.py
+  s_ca34731f4d531e::t_8458753d479078 17-20,34,143,213-214,265-271,373-379,386,389-391,398-399,403,412-416,419,421-436,448-453,477-478,630-641,652,654-656,679-686
+sdks/sandbox/kotlin/sandbox/src/test/kotlin/com/alibaba/opensandbox/sandbox/infrastructure/adapters/service/IsolatedSessionsAdapterTest.kt
+  s_ca34731f4d531e::t_8458753d479078 23,661-672
+  s_ca34731f4d531e::t_d615bdb34e3e98 673-674
+components/egress/internal/fastsandbox/vault.go
+  s_ca34731f4d531e::t_8458753d479078 1-597
+components/egress/pkg/observability/droptelemetry/nflog_other.go
+  s_ca34731f4d531e::t_8458753d479078 1-26
+components/egress/pkg/firewall/nftables/conntrack.go
+  s_ca34731f4d531e::t_8458753d479078 1-95
+components/egress/pkg/firewall/nftables/withdrawal_echo_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-123
+components/egress/pkg/firewall/nftables/runner_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-137
+components/egress/tests/test_system_resolve.py
+  s_ca34731f4d531e::t_8458753d479078 369-401,1016-1030
+  s_ca34731f4d531e::t_8502f9c869dccd 1031-1032
+benchmark/tools/internal/cli/root.go
+  s_ca34731f4d531e::t_8458753d479078 233
+tests/go/e2e_test.go
+  s_ca34731f4d531e::t_8458753d479078 19,21,23,299-549
+components/egress/docs/mitmproxy-transparent.md
+  s_ca34731f4d531e::t_8458753d479078 131,224,226,230,274-275
+components/egress/tests/test_subject_incremental.py
+  s_ca34731f4d531e::t_8458753d479078 123-124,393-402
+manifests/charts/fast-sandbox/values.yaml
+  s_ca34731f4d531e::t_8458753d479078 131
+components/egress/docs/policy-traffic-vault-flow.md
+  s_ca34731f4d531e::t_8458753d479078 9,31,95,154-158
+components/egress/pkg/credentialvault/source_inline.go
+  s_ca34731f4d531e::t_8458753d479078 22-23,50-51
+  s_ca34731f4d531e::t_40513e7916adf0 52
+components/egress/pkg/mitm/mitmproxy/fsb_interception_compat_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-41
+components/egress/tests/test_system_h2.py
+  s_ca34731f4d531e::t_8458753d479078 64-67,511-543
+  s_ca34731f4d531e::t_7aa8a7727298b6 544
+components/execd/pkg/web/controller/filesystem_windows.go
+  s_ca34731f4d531e::t_8458753d479078 29,32,282,295-300,308-316,327-329
+docs/guides/lifecycle-hooks.md
+  s_ca34731f4d531e::t_8458753d479078 3,19-20
+components/egress/pkg/policy/atomic_store_linux.go
+  s_ca34731f4d531e::t_8458753d479078 184-207,216,230,236-242,451-462,474-477,830-847,867
+components/egress/pkg/credentialvault/source_exchange.go
+  s_ca34731f4d531e::t_8458753d479078 62-64,67-70,72,95,98-104
+components/egress/tests/test_credential_bound.py
+  s_ca34731f4d531e::t_8458753d479078 354-369,1451-1505,1527,1532,1624-1657
+  s_ca34731f4d531e::t_d5e301ab402989 1658
+components/egress/pkg/firewall/quarantine/namespace_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-103
+kubernetes/internal/controller/sandboxsnapshot_controller_test.go
+  s_ca34731f4d531e::t_8458753d479078 23,31,34,43-44,539-665
+  s_ca34731f4d531e::t_68acff4cc27c1f 666-667
+manifests/charts/base/Chart.yaml
+  s_ca34731f4d531e::t_8458753d479078 18
+manifests/charts/controller/values.yaml
+  s_ca34731f4d531e::t_8458753d479078 101-102
+sdks/sandbox/csharp/tests/OpenSandbox.Tests/SandboxesAdapterTests.cs
+  s_ca34731f4d531e::t_8458753d479078 31-42
+  s_ca34731f4d531e::t_30822428b37d33 30
+sdks/sandbox/csharp/src/OpenSandbox/Sandbox.cs
+  s_ca34731f4d531e::t_8458753d479078 718,813
+components/egress/internal/scan/scan_detection_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-435
+components/egress/pkg/forwarder/forwarder.go
+  s_ca34731f4d531e::t_8458753d479078 39,45-47,53,56-80,196-202,208,216,222,234-236,239-240,245-246,253,255-259,423,425-429,432
+components/egress/internal/fastsandbox/interception.go
+  s_ca34731f4d531e::t_8458753d479078 1-286
+sdks/sandbox/python/src/opensandbox/api/lifecycle/models/create_sandbox_request.py
+  s_ca34731f4d531e::t_8458753d479078 78,80-82
+oseps/README.md
+  s_ca34731f4d531e::t_8458753d479078 15,30-31,33,42,45-47
+components/egress/build.sh
+  s_ca34731f4d531e::t_8458753d479078 41,67,71
+components/egress/pkg/mitm/revisionruntime/bootstrap_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-426
+components/egress/pkg/firewall/nftables/interval.go
+  s_ca34731f4d531e::t_8458753d479078 1-148
+components/e2b-shim/pkg/adapter/ports.go
+  s_ca34731f4d531e::t_8458753d479078 1-94
+components/egress/pkg/firewall/nftables/apply_effect_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-152
+components/egress/pkg/observability/telemetry/init.go
+  s_ca34731f4d531e::t_8458753d479078 1-64
+components/egress/pkg/firewall/nftables/singleton_optin_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-61
+components/egress/pkg/observability/telemetry/init_tracing_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-64
+components/egress/internal/fastsandbox/transition_actions_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-811
+components/egress/pkg/firewall/fastsandboxnft/netlink_fastpath_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-233
+components/egress/internal/fastsandbox/subject_target_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-61
+components/egress/pkg/firewall/quarantine/fence.go
+  s_ca34731f4d531e::t_8458753d479078 1-141
+components/egress/pkg/config/config_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-95
+sdks/sandbox/kotlin/sandbox/src/main/kotlin/com/alibaba/opensandbox/sandbox/SandboxManager.kt
+  s_ca34731f4d531e::t_8458753d479078 227-234
+components/egress/pkg/observability/events/webhook_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-178
+sdks/sandbox/python/src/opensandbox/api/egress/models/network_policy.py
+  s_ca34731f4d531e::t_8458753d479078 37-39
+components/egress/pkg/mitm/mitmproxy/upstream_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-116
+components/egress/internal/sidecar/revision_recovery_integration_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-303
+components/egress/tools/egress-trace/main.go
+  s_ca34731f4d531e::t_8458753d479078 24,31-32,36,40,49-53,119-154,202-204,206,214-225,227-238,240-253,256-260,263,267-270,275,281,287,309-317,479-482,484-488,499-501,504-518,537,545,550-551,597,599-612,616-618,635,660-667,681,689-693,725,735,743
+components/execd/pkg/runtime/bash_session_group_linux.go
+  s_ca34731f4d531e::t_8458753d479078 1-359
+components/egress/internal/fastsandbox/vault_persist_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-987
+components/egress/internal/sidecar/revision_launch_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-397
+components/egress/pkg/firewall/quarantine/namespace_linux.go
+  s_ca34731f4d531e::t_8458753d479078 1-130
+components/egress/pkg/mitm/mitmproxy/wait.go
+  s_ca34731f4d531e::t_8458753d479078 1-61
+components/egress/internal/fastsandbox/transition_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-87
+sdks/sandbox/python/src/opensandbox/adapters/sandboxes_adapter.py
+  s_ca34731f4d531e::t_8458753d479078 241,256,693-695,708
+components/execd/pkg/web/controller/command_test.go
+  s_ca34731f4d531e::t_8458753d479078 19,23,85-140
+  s_ca34731f4d531e::t_f72030c2146aa1 141
+components/egress/pkg/mitm/revisionruntime/bootstrap.go
+  s_ca34731f4d531e::t_8458753d479078 1-180
+sdks/sandbox/javascript/src/manager.ts
+  s_ca34731f4d531e::t_8458753d479078 164-167
+components/egress/pkg/firewall/nftables/apply_effect.go
+  s_ca34731f4d531e::t_8458753d479078 1-74
+server/opensandbox_server/api/lifecycle.py
+  s_ca34731f4d531e::t_8458753d479078 338-340
+server/opensandbox_server/config.py
+  s_ca34731f4d531e::t_8458753d479078 937-945
+server/tests/test_docker_snapshot_runtime.py
+  s_ca34731f4d531e::t_8458753d479078 36,102,109,119-151,501
+components/egress/pkg/mitm/passthrough/config.go
+  s_ca34731f4d531e::t_8458753d479078 1-94
+specs/execd-api.yaml
+  s_ca34731f4d531e::t_8458753d479078 1017-1020,1827-1830
+components/egress/internal/fastsandbox/policy_snapshot.go
+  s_ca34731f4d531e::t_8458753d479078 1-377
+components/egress/pkg/firewall/nftables/pre_inbound_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-132
+components/ingress/pkg/proxy/websocket.go
+  s_ca34731f4d531e::t_8458753d479078 215-218,361-363
+components/egress/tests/test_subject_revision.py
+  s_ca34731f4d531e::t_8458753d479078 24,307-356
+  s_ca34731f4d531e::t_9e51a9d1924e80 357
+components/e2b-shim/pkg/adapter/adapter_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-1169
+components/egress/pkg/firewall/nftables/drop_telemetry.go
+  s_ca34731f4d531e::t_8458753d479078 1-54
+components/egress/pkg/observability/droptelemetry/nflog_linux.go
+  s_ca34731f4d531e::t_8458753d479078 1-102
+components/egress/internal/sidecar/nft.go
+  s_ca34731f4d531e::t_8458753d479078 1-131
+sdks/sandbox/python/tests/test_sandbox_sync_service_adapter_lifecycle.py
+  s_ca34731f4d531e::t_8458753d479078 57-60
+components/egress/internal/fastsandbox/subject_mutations_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-948
+components/egress/pkg/firewall/fastsandboxnft/upstream.go
+  s_ca34731f4d531e::t_8458753d479078 1-314
+manifests/charts/opensandbox/values.yaml
+  s_ca34731f4d531e::t_8458753d479078 25
+server/tests/k8s/test_k8s_client.py
+  s_ca34731f4d531e::t_8458753d479078 569-588
+components/egress/pkg/mitm/revision/subject_lifecycle_unix.go
+  s_ca34731f4d531e::t_8458753d479078 1-410
+components/egress/pkg/mitm/passthrough/config_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-146
+cli/src/opensandbox_cli/commands/snapshot.py
+  s_ca34731f4d531e::t_8458753d479078 27,32-36,117,138
+server/opensandbox_server/services/k8s/batchsandbox_provider.py
+  s_ca34731f4d531e::t_8458753d479078 41,164-183,341,514-516,567-568,635-639,898-901,909,916-917,930,1088,1110,1211-1213,1216-1219,1231
+components/egress/internal/sidecar/revision_publication_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-657
+manifests/charts/server/README.md
+  s_ca34731f4d531e::t_8458753d479078 132
+components/egress/docs/benchmark.md
+  s_ca34731f4d531e::t_8458753d479078 98,101-103
+components/egress/tests/smoke-fast-sandbox.sh
+  s_ca34731f4d531e::t_8458753d479078 309,312-314,318-322,444,446,448-450,1022,1129,1180,1359
+components/egress/pkg/dnsproxy/selector_test.go
+  s_ca34731f4d531e::t_8458753d479078 28
+sdks/sandbox/kotlin/sandbox/src/main/kotlin/com/alibaba/opensandbox/sandbox/infrastructure/adapters/service/IsolatedFilesystemAdapter.kt
+  s_ca34731f4d531e::t_8458753d479078 243
+components/egress/pkg/firewall/nftables/established_drop_linux_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-155
+components/egress/internal/fastsandbox/actions.go
+  s_ca34731f4d531e::t_8458753d479078 1-669
+components/egress/pkg/observability/droptelemetry/rules.go
+  s_ca34731f4d531e::t_8458753d479078 1-92
+components/egress/pkg/credentialvault/source.go
+  s_ca34731f4d531e::t_8458753d479078 80,89
+sdks/sandbox/kotlin/sandbox/src/main/kotlin/com/alibaba/opensandbox/sandbox/Sandbox.kt
+  s_ca34731f4d531e::t_8458753d479078 595,607-611,1699,1741-1746,1801
+components/egress/internal/sidecar/nft_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-60
+sdks/sandbox/python/src/opensandbox/sync/services/sandbox.py
+  s_ca34731f4d531e::t_8458753d479078 113,224-226,232
+components/egress/pkg/firewall/nftables/testdata/drop-reasons.tsv
+  s_ca34731f4d531e::t_8458753d479078 1-10
+server/tests/k8s/test_agent_sandbox_provider.py
+  s_ca34731f4d531e::t_8458753d479078 469-476
+components/egress/pkg/credentialvault/resolver_credential_manager.go
+  s_ca34731f4d531e::t_8458753d479078 24,59-61,110-111,157-158,160-162,229,252-253,255,257,273-294,301,304-309,319-320,323-333
+components/egress/pkg/policy/coverage_test.go
+  s_ca34731f4d531e::t_8458753d479078 21
+components/egress/internal/fastsandbox/transition.go
+  s_ca34731f4d531e::t_8458753d479078 1-121
+components/egress/mitmscripts/revision_publication.py
+  s_ca34731f4d531e::t_8458753d479078 221-229
+components/egress/internal/sidecar/static_passthrough_mutation_test.go
+  s_ca34731f4d531e::t_8458753d479078 1-135
+server/opensandbox_server/services/fast_sandbox/fastpath_client.py
+  s_ca34731f4d531e::t_8458753d479078 23,54-60,65-72,76-77,90-104,565,573-574,927-1011,1016,1018-1020,1022-1024,1026-1028,1030-1032,1034-1036,1042-1043,1054-1059
+server/opensandbox_server/services/fast_sandbox/vault.py
+  s_ca34731f4d531e::t_8458753d479078 316,324,341-342,360,373,375-377,382
+manifests/charts/opensandbox/Chart.lock
+  s_ca34731f4d531e::t_2ecb5e2ec28d77 4,7,10,13,16,19-21
+server/opensandbox_server/services/fast_sandbox/generated/fastpath_pb2.py
+  s_ca34731f4d531e::t_eee2cbed2dd45b 29,49-78,95-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9137e4a62991ea35f9002c8b332b171ba2db2c28",
+  "prompts": {},
+  "sessions": {
+    "s_ca34731f4d531e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a07-8a8d-7482-86fc-7a423cccbd04",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "skywearr <200480810+skywearr@users.noreply.github.com>"
+    }
+  }
+}
