@@ -1,0 +1,24 @@
+server/tests/k8s/test_startup_diagnostics.py
+  s_ca34731f4d531e::t_78301018faa8ae 190-198,202-223
+  s_ca34731f4d531e::t_b14e453d1872ae 224-225
+server/tests/k8s/test_kubernetes_service.py
+  s_ca34731f4d531e::t_78301018faa8ae 2086,2088,2090-2092,2110-2113,2116
+server/opensandbox_server/services/k8s/k8s_diagnostics.py
+  s_ca34731f4d531e::t_78301018faa8ae 539,552,559-562
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ac40661b51b3ba43f6324485a541a98976572664",
+  "prompts": {},
+  "sessions": {
+    "s_ca34731f4d531e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a07-8a8d-7482-86fc-7a423cccbd04",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "skywearr <200480810+skywearr@users.noreply.github.com>"
+    }
+  }
+}
