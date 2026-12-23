@@ -1,0 +1,142 @@
+components/nodeagent/pkg/sink/file/file_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 25,82-112,611-722
+  s_ca34731f4d531e::t_0743ce27633e0f 723
+components/nodeagent/pkg/source/containerlogs/source.go
+  s_ca34731f4d531e::t_77f340aab5fbad 794-797
+components/nodeagent/pkg/sink/file/file.go
+  s_ca34731f4d531e::t_77f340aab5fbad 405-409,853-855,872-897
+  s_ca34731f4d531e::t_2cff975426920b 898-899
+.github/workflows/fast-sandbox-test.yml
+  s_ca34731f4d531e::t_77f340aab5fbad 11,38,71,73-74,80,87,89
+specs/sandbox-lifecycle.yml
+  s_ca34731f4d531e::t_77f340aab5fbad 880-883,2121-2128
+components/egress/pkg/firewall/nftables/manager_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 482,516,618,620,631-855
+  s_ca34731f4d531e::t_928b5cc9e779af 856
+components/e2b-shim/pkg/rules/create_options_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 30-33
+server/opensandbox_server/services/constants.py
+  s_ca34731f4d531e::t_77f340aab5fbad 192
+components/egress/pkg/firewall/nftables/manager.go
+  s_ca34731f4d531e::t_77f340aab5fbad 100-109,217-221,319-333,625-627
+components/e2b-shim/pkg/envdinit/initializer.go
+  s_ca34731f4d531e::t_77f340aab5fbad 1-176
+cli/README.md
+  s_ca34731f4d531e::t_77f340aab5fbad 325-326
+components/e2b-shim/internal/fakeenvd/server.go
+  s_ca34731f4d531e::t_77f340aab5fbad 1-131
+components/e2b-shim/pkg/adapter/adapter.go
+  s_ca34731f4d531e::t_77f340aab5fbad 358
+scripts/fast-sandbox-env/tests/test_credential_bound_bench_reports.py
+  s_ca34731f4d531e::t_77f340aab5fbad 20
+scripts/fast-sandbox-env/integration-env.sh
+  s_ca34731f4d531e::t_77f340aab5fbad 301-304,1228-1251,1414-1415,1827,1831-1833,1836-1837,1876-1886,1978-1987,2925,2927-2928,2930,2932,2935-2936,4600-4601,4603,5253,5255-5258,5263-5266,5268-5274,5280,5312-5316,5329-5343,5426-5430,6021-6024,6044,6222,6226-6228
+components/e2b-shim/pkg/rules/metadata_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 30
+server/tests/k8s/test_agent_sandbox_provider.py
+  s_ca34731f4d531e::t_77f340aab5fbad 767-798
+.github/workflows/fast-sandbox-e2e.yml
+  s_ca34731f4d531e::t_77f340aab5fbad 17,49,94,99
+server/opensandbox_server/services/k8s/agent_sandbox_provider.py
+  s_ca34731f4d531e::t_77f340aab5fbad 118,712-713,727,808-819
+  s_ca34731f4d531e::t_f79b909da4a50b 820
+manifests/third-party/fast-sandbox.commit
+  s_ca34731f4d531e::t_77f340aab5fbad 14
+components/e2b-shim/pkg/rules/template_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 35-37,77-78,100,110-118
+server/tests/test_fsb_volumes_mapping.py
+  s_ca34731f4d531e::t_77f340aab5fbad 410-440
+components/e2b-shim/README.md
+  s_ca34731f4d531e::t_77f340aab5fbad 18-22,74-75,100,111,155
+scripts/fast-sandbox-env/verify/idle-pause.sh
+  s_ca34731f4d531e::t_77f340aab5fbad 190-191,193
+sdks/sandbox/python/src/opensandbox/api/lifecycle/models/sandbox_status.py
+  s_ca34731f4d531e::t_77f340aab5fbad 72-79
+scripts/fast-sandbox-env/tests/test_credential_bound.py
+  s_ca34731f4d531e::t_77f340aab5fbad 573,577,581,583,591-596,875,879-880,883-885,888-895
+.github/workflows/kubernetes-nightly-build.yml
+  s_ca34731f4d531e::t_77f340aab5fbad 371
+components/e2b-shim/pkg/config/config.go
+  s_ca34731f4d531e::t_77f340aab5fbad 76
+cli/src/opensandbox_cli/commands/terminal.py
+  s_ca34731f4d531e::t_77f340aab5fbad 46-49,55-58,228-249,252,262,272-277,294-298,300-310,312-314,329-331,434,454-455,478
+server/opensandbox_server/api/lifecycle.py
+  s_ca34731f4d531e::t_77f340aab5fbad 111-118
+server/opensandbox_server/services/k8s/kubernetes_service.py
+  s_ca34731f4d531e::t_77f340aab5fbad 69,76,155-157,169-192,659-677,755,1734-1739,1769-1771,1809-1812
+  s_ca34731f4d531e::t_1ee7b61d948401 732-738
+server/opensandbox_server/services/fast_sandbox/create_mapping.py
+  s_ca34731f4d531e::t_77f340aab5fbad 584,742,795-797,820-821
+server/opensandbox_server/services/k8s/snapshot_runtime.py
+  s_ca34731f4d531e::t_77f340aab5fbad 29,228,612
+components/egress/pkg/dnsproxy/proxy.go
+  s_ca34731f4d531e::t_77f340aab5fbad 276,322-323,330,368-370,374-387
+  s_ca34731f4d531e::t_bd654af14b2bd5 388-389
+components/nodeagent/pkg/source/containerlogs/source_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 3003,3025-3032
+components/egress/pkg/firewall/nftables/established_drop.go
+  s_ca34731f4d531e::t_77f340aab5fbad 24,174-178,203-225,393-433
+  s_ca34731f4d531e::t_1d7ba9b8c8aa0e 434
+components/e2b-shim/pkg/envdinit/initializer_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 1-323
+server/tests/k8s/test_kubernetes_service.py
+  s_ca34731f4d531e::t_77f340aab5fbad 1808-1901,2624-2638,2739-2765,3665-3684
+  s_ca34731f4d531e::t_15abf00b929334 3685
+tests/python/tests/test_fsb_volumes_e2e.py
+  s_ca34731f4d531e::t_77f340aab5fbad 708,749,751,760-786,795-806,827-836,1635-1655
+  s_ca34731f4d531e::t_31e5633d9f2984 1656-1657
+sdks/sandbox/javascript/src/api/lifecycle.ts
+  s_ca34731f4d531e::t_77f340aab5fbad 431-435,1499-1506
+cli/tests/test_commands.py
+  s_ca34731f4d531e::t_77f340aab5fbad 19,27,60-65,2807-2857,2871,2887,2897-2899,2960-3116
+  s_ca34731f4d531e::t_766f7be9bf25b0 3117
+scripts/fast-sandbox-env/tests/test_volume_store.py
+  s_ca34731f4d531e::t_77f340aab5fbad 166-167,173,216-218,225-440
+  s_ca34731f4d531e::t_75bef3b7ac9ab6 441
+components/e2b-shim/pkg/config/config_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 51-52,175,261,271,382-388,393-396
+oseps/0039-pre-pause-memory-reclaim-for-fast-sandbox.md
+  s_ca34731f4d531e::t_77f340aab5fbad 1-393
+components/e2b-shim/pkg/config/validate.go
+  s_ca34731f4d531e::t_77f340aab5fbad 228
+components/e2b-shim/pkg/adapter/ports.go
+  s_ca34731f4d531e::t_77f340aab5fbad 39,78-79
+oseps/README.md
+  s_ca34731f4d531e::t_77f340aab5fbad 47
+components/egress/pkg/dnsproxy/proxy_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 435-526
+scripts/fast-sandbox-env/README.md
+  s_ca34731f4d531e::t_77f340aab5fbad 40,42,46,95
+server/opensandbox_server/services/k8s/error_helpers.py
+  s_ca34731f4d531e::t_77f340aab5fbad 20,51-54
+scripts/fast-sandbox-env/volume-store.sh
+  s_ca34731f4d531e::t_77f340aab5fbad 1-1082
+components/e2b-shim/pkg/rules/template.go
+  s_ca34731f4d531e::t_77f340aab5fbad 38,66,96
+components/egress/pkg/firewall/nftables/dynamic.go
+  s_ca34731f4d531e::t_77f340aab5fbad 33-34,47-51,61,122-125,158,171,185-266,315-321,457,481-486
+components/egress/pkg/firewall/nftables/revalidation_capacity_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 39
+components/e2b-shim/pkg/envdinit/adapter_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 1-169
+components/e2b-shim/internal/fakeenvd/server_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 1-92
+components/e2b-shim/pkg/adapter/adapter_test.go
+  s_ca34731f4d531e::t_77f340aab5fbad 214-217
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c0823bff7665e6e9fa9b4d98047ba70260e9ec08",
+  "prompts": {},
+  "sessions": {
+    "s_ca34731f4d531e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a07-8a8d-7482-86fc-7a423cccbd04",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "skywearr <200480810+skywearr@users.noreply.github.com>"
+    }
+  }
+}
